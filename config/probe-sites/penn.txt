@@ -1,5 +1,1 @@
-penn-bpp | https://www.med.upenn.edu/postdoc/bpp-jobs
 penn-faculty | https://facultyjobs.upenn.edu/
-penn-faculty-robots | https://facultyjobs.upenn.edu/robots.txt
-penn-bpp-r | https://www.med.upenn.edu/postdoc/bpp-jobs | render
-penn-faculty-r | https://facultyjobs.upenn.edu/#postdoctoral-positions | render

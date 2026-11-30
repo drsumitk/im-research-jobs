@@ -74,7 +74,7 @@ def _save_html(label, text):
     d = OUT / "html"
     d.mkdir(parents=True, exist_ok=True)
     name = re.sub(r"[^A-Za-z0-9]+", "-", label).strip("-")[:60] or "page"
-    (d / f"{name}.html").write_text(text[:400000], encoding="utf-8")
+    (d / f"{name}.html").write_text(text[:3000000], encoding="utf-8")
 
 
 def probe_site(http, label, url):
