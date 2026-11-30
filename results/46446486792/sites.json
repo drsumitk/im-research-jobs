@@ -1,0 +1,154 @@
+[
+ {
+  "label": "penn-faculty",
+  "url": "https://facultyjobs.upenn.edu/",
+  "status": 200,
+  "length": 653293,
+  "final": "https://facultyjobs.upenn.edu/",
+  "title": "Penn Faculty Jobs | Search Jobs",
+  "ats": {
+   "interfolio": [
+    "https://apply.interfolio.com/128348",
+    "https://apply.interfolio.com/129983",
+    "https://apply.interfolio.com/134147",
+    "https://apply.interfolio.com/141297",
+    "https://apply.interfolio.com/141400"
+   ]
+  },
+  "job_links": [
+   {
+    "text": "Skip to main content",
+    "href": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content"
+   },
+   {
+    "text": "Faculty Jobs",
+    "href": "https://facultyjobs.upenn.edu/node/453"
+   },
+   {
+    "text": "school faculty affairs contacts",
+    "href": "https://faculty.upenn.edu/wp-content/uploads/Contact-list-for-Job-board.pdf"
+   },
+   {
+    "text": "Careers at Penn",
+    "href": "https://www.hr.upenn.edu/PennHR/careers-at-penn"
+   },
+   {
+    "text": "Moon Family Postdoctoral Fellowship, 2026-27",
+    "href": "https://apply.interfolio.com/177884"
+   },
+   {
+    "text": "McNeil Center Barra Postdoctoral Fellowship (24 months)",
+    "href": "https://apply.interfolio.com/171764"
+   },
+   {
+    "text": "Causal Inference Postdoctoral Researchers - Center for Causal Inference",
+    "href": "https://apply.interfolio.com/195422"
+   },
+   {
+    "text": "Liver Cancer and Ultrasound Imaging Postdoc Fellowship",
+    "href": "https://apply.interfolio.com/191056"
+   },
+   {
+    "text": "Postdoc fellow \u2013 CRISPR screens in hematopoietic stem cells to study replication",
+    "href": "https://apply.interfolio.com/189184"
+   },
+   {
+    "text": "Postdoc fellows in cancer immunology and cardiovascular biology",
+    "href": "https://apply.interfolio.com/186048"
+   },
+   {
+    "text": "Postdoctoral Fellow",
+    "href": "https://apply.interfolio.com/191001"
+   },
+   {
+    "text": "Postdoctoral Fellow - Reproductive Biology",
+    "href": "https://apply.interfolio.com/183045"
+   },
+   {
+    "text": "Postdoctoral Fellow in Cancer Biology",
+    "href": "https://apply.interfolio.com/175330"
+   },
+   {
+    "text": "Postdoctoral Fellow in computational neuroimaging",
+    "href": "https://apply.interfolio.com/182811"
+   },
+   {
+    "text": "Postdoctoral Fellow in Social and Psychological Wellbeing and Aging at the Unive",
+    "href": "https://apply.interfolio.com/195388"
+   },
+   {
+    "text": "Postdoctoral Fellow \u2013 Bone Marrow Adipocyte Biology and Maternal Skeletal Health",
+    "href": "https://apply.interfolio.com/196281"
+   },
+   {
+    "text": "Postdoctoral Fellowship in Community-based Implementation Research",
+    "href": "https://apply.interfolio.com/196851"
+   },
+   {
+    "text": "Postdoctoral Fellowship: Molecular dependencies in lung cancer",
+    "href": "https://apply.interfolio.com/197737"
+   },
+   {
+    "text": "Postdoctoral Fellowships in AI & Medical Imaging",
+    "href": "https://apply.interfolio.com/183891"
+   },
+   {
+    "text": "Postdoctoral Position in Cancer Metabolism and Molecular Imaging",
+    "href": "https://apply.interfolio.com/196026"
+   },
+   {
+    "text": "Postdoctoral Position in In Vivo Analysis of Basal Ganglia Circuit Function",
+    "href": "https://apply.interfolio.com/180242"
+   },
+   {
+    "text": "Postdoctoral Position in Physiology and Regeneration",
+    "href": "https://apply.interfolio.com/189959"
+   },
+   {
+    "text": "Postdoctoral Positions in Functional Transcriptomics, Cell Signaling, and Cancer",
+    "href": "https://apply.interfolio.com/196441"
+   },
+   {
+    "text": "Postdoctoral Research - Cancer Biology",
+    "href": "https://apply.interfolio.com/197733"
+   },
+   {
+    "text": "Postdoctoral Researcher - Health Services and Health Economics Research",
+    "href": "https://apply.interfolio.com/190196"
+   }
+  ],
+  "followed": [
+   {
+    "url": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "final": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "status": 200,
+    "ats": {
+     "interfolio": [
+      "https://apply.interfolio.com/128348",
+      "https://apply.interfolio.com/129983",
+      "https://apply.interfolio.com/134147",
+      "https://apply.interfolio.com/141297",
+      "https://apply.interfolio.com/141400"
+     ]
+    }
+   },
+   {
+    "url": "https://facultyjobs.upenn.edu/node/453",
+    "final": "https://facultyjobs.upenn.edu/node/453",
+    "status": 200,
+    "ats": {}
+   },
+   {
+    "url": "https://www.hr.upenn.edu/PennHR/careers-at-penn",
+    "status": "robots",
+    "note": "robots.txt could not be read (no answer), so the site is skipped today"
+   },
+   {
+    "url": "https://apply.interfolio.com/177884",
+    "final": "https://apply.interfolio.com/177884",
+    "status": 200,
+    "ats": {}
+   }
+  ]
+ }
+]
