@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_utc": "2026-11-30 08:47 UTC",
+  "generated_utc": "2026-11-30 15:10 UTC",
   "today": "2026-11-30",
   "ai_enabled": true,
-  "ai_calls": 105,
+  "ai_calls": 69,
   "log": [
-   "AI classifier failed on 105 posting(s) (HTTP 401 x105); details are in the GitHub Actions log. Each posting is retried at most 3 times."
+   "AI classifier failed on 69 posting(s) (HTTP 401 x69); details are in the GitHub Actions log. Each posting is retried at most 3 times."
   ],
-  "total": 510
+  "total": 516
  },
  "sources": [
   {
@@ -45,7 +45,7 @@
    "label": "Vanderbilt University Medical Center",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 175,
+   "found": 176,
    "candidates": 1,
    "too_old": 0,
    "status": "ok",
@@ -134,12 +134,15 @@
    "school": "Penn",
    "rank": 5,
    "source": "penn-postdoc",
-   "label": "Penn Biomedical Postdoctoral Programs job list",
-   "type": "manual",
+   "label": "Penn faculty and postdoc job list, Perelman School of Medicine postdoctoral positions",
+   "type": "rendered",
    "checked": "2026-11-30",
-   "status": "manual",
-   "url": "https://www.med.upenn.edu/postdoc/bpp-jobs",
-   "note": "Postdoc office list; could not be checked for automated reading, so it is linked for a manual look."
+   "found": 32,
+   "candidates": 2,
+   "too_old": 30,
+   "status": "ok",
+   "new_details": 0,
+   "detail_errors": 0
   },
   {
    "school": "Pittsburgh",
@@ -170,11 +173,11 @@
    "label": "Washington University in St. Louis",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 224,
+   "found": 222,
    "candidates": 15,
-   "too_old": 43,
+   "too_old": 42,
    "status": "ok",
-   "new_details": 10,
+   "new_details": 6,
    "detail_errors": 0
   },
   {
@@ -184,7 +187,7 @@
    "label": "Duke University and Duke Health",
    "type": "rmk",
    "checked": "2026-11-30",
-   "found": 262,
+   "found": 263,
    "candidates": 31,
    "too_old": 3,
    "status": "ok",
@@ -258,7 +261,7 @@
    "candidates": 6,
    "too_old": 8,
    "status": "ok",
-   "new_details": 5,
+   "new_details": 4,
    "detail_errors": 0
   },
   {
@@ -374,9 +377,9 @@
    "label": "University of Michigan",
    "type": "html_list",
    "checked": "2026-11-30",
-   "found": 39,
-   "candidates": 11,
-   "too_old": 12,
+   "found": 40,
+   "candidates": 10,
+   "too_old": 14,
    "status": "ok",
    "new_details": 0,
    "detail_errors": 0
@@ -427,7 +430,7 @@
    "label": "University of Chicago",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 237,
+   "found": 232,
    "candidates": 1,
    "too_old": 1,
    "status": "ok",
@@ -455,7 +458,7 @@
    "label": "Emory University and Emory Healthcare (incl. faculty and postdoc portal)",
    "type": "jibe",
    "checked": "2026-11-30",
-   "found": 475,
+   "found": 474,
    "candidates": 18,
    "too_old": 33,
    "status": "ok",
@@ -585,7 +588,7 @@
    "label": "Atrium Health Wake Forest Baptist and Wake Forest School of Medicine",
    "type": "mcloud",
    "checked": "2026-11-30",
-   "found": 27,
+   "found": 31,
    "candidates": 0,
    "too_old": 5,
    "status": "ok",
@@ -621,7 +624,7 @@
    "label": "Cleveland Clinic",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 305,
+   "found": 306,
    "candidates": 4,
    "too_old": 8,
    "status": "ok",
@@ -646,8 +649,12 @@
    "label": "University Hospitals Cleveland Medical Center",
    "type": "mcloud",
    "checked": "2026-11-30",
-   "status": "error",
-   "error": "FetchError: HTTP 503 from jobsapi-internal.m-cloud.io"
+   "found": 477,
+   "candidates": 0,
+   "too_old": 1,
+   "status": "ok",
+   "new_details": 0,
+   "detail_errors": 0
   },
   {
    "school": "Utah",
@@ -681,11 +688,11 @@
    "label": "Ohio State University and Wexner Medical Center",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 352,
+   "found": 353,
    "candidates": 17,
    "too_old": 32,
    "status": "ok",
-   "new_details": 14,
+   "new_details": 9,
    "detail_errors": 0
   },
   {
@@ -707,10 +714,10 @@
    "type": "workday",
    "checked": "2026-11-30",
    "found": 273,
-   "candidates": 29,
+   "candidates": 31,
    "too_old": 96,
    "status": "ok",
-   "new_details": 23,
+   "new_details": 25,
    "detail_errors": 0
   },
   {
@@ -720,11 +727,11 @@
    "label": "UT Austin (incl. Dell Medical School)",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 242,
-   "candidates": 4,
-   "too_old": 38,
+   "found": 240,
+   "candidates": 3,
+   "too_old": 39,
    "status": "ok",
-   "new_details": 4,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -760,7 +767,7 @@
    "type": "html_list",
    "checked": "2026-11-30",
    "found": 62,
-   "candidates": 8,
+   "candidates": 9,
    "too_old": 34,
    "status": "ok",
    "new_details": 0,
@@ -773,7 +780,7 @@
    "label": "Medical College of Wisconsin",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 226,
+   "found": 225,
    "candidates": 1,
    "too_old": 7,
    "status": "ok",
@@ -840,11 +847,11 @@
    "label": "Tulane University (academic and postdoc)",
    "type": "oracle",
    "checked": "2026-11-30",
-   "found": 67,
-   "candidates": 2,
+   "found": 68,
+   "candidates": 3,
    "too_old": 18,
    "status": "ok",
-   "new_details": 0,
+   "new_details": 1,
    "detail_errors": 0
   },
   {
@@ -854,7 +861,7 @@
    "label": "University of Rochester",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 270,
+   "found": 265,
    "candidates": 0,
    "too_old": 8,
    "status": "ok",
@@ -952,11 +959,11 @@
    "label": "University of Kansas Medical Center",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 156,
+   "found": 157,
    "candidates": 8,
    "too_old": 8,
    "status": "ok",
-   "new_details": 6,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -998,7 +1005,7 @@
    "candidates": 2,
    "too_old": 3,
    "status": "ok",
-   "new_details": 1,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -1114,11 +1121,11 @@
    "label": "Mass General Brigham (MGH, Brigham and Women's)",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 1247,
+   "found": 1082,
    "candidates": 13,
    "too_old": 46,
    "status": "ok",
-   "new_details": 10,
+   "new_details": 5,
    "detail_errors": 0
   },
   {
@@ -1150,11 +1157,11 @@
    "label": "Medical University of South Carolina",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 297,
+   "found": 298,
    "candidates": 3,
    "too_old": 29,
    "status": "ok",
-   "new_details": 2,
+   "new_details": 1,
    "detail_errors": 0
   },
   {
@@ -1215,7 +1222,7 @@
    "candidates": 2,
    "too_old": 23,
    "status": "ok",
-   "new_details": 1,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -1283,11 +1290,11 @@
    "label": "Thomas Jefferson University and Jefferson Health",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 292,
+   "found": 291,
    "candidates": 4,
    "too_old": 10,
    "status": "ok",
-   "new_details": 3,
+   "new_details": 1,
    "detail_errors": 0
   },
   {
@@ -1433,11 +1440,11 @@
    "label": "University of Arkansas for Medical Sciences (UA System Workday, Little Rock only)",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 165,
+   "found": 166,
    "candidates": 2,
    "too_old": 7,
    "status": "ok",
-   "new_details": 2,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -1476,7 +1483,7 @@
    "candidates": 2,
    "too_old": 9,
    "status": "ok",
-   "new_details": 2,
+   "new_details": 1,
    "detail_errors": 0
   },
   {
@@ -1569,8 +1576,8 @@
    "label": "Texas A&M University (incl. Health Science Center)",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 67,
-   "candidates": 7,
+   "found": 70,
+   "candidates": 8,
    "too_old": 12,
    "status": "ok",
    "new_details": 4,
@@ -1594,7 +1601,7 @@
    "label": "MU Health Care",
    "type": "phenom",
    "checked": "2026-11-30",
-   "found": 76,
+   "found": 74,
    "candidates": 0,
    "too_old": 0,
    "status": "ok",
@@ -1619,7 +1626,7 @@
    "label": "Tufts University (incl. School of Medicine and HNRCA)",
    "type": "jibe",
    "checked": "2026-11-30",
-   "found": 72,
+   "found": 73,
    "candidates": 2,
    "too_old": 9,
    "status": "ok",
@@ -1633,7 +1640,7 @@
    "label": "Tufts Medicine (Tufts Medical Center)",
    "type": "phenom",
    "checked": "2026-11-30",
-   "found": 167,
+   "found": 166,
    "candidates": 0,
    "too_old": 2,
    "status": "ok",
@@ -1672,7 +1679,7 @@
    "label": "Meharry Medical College",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 36,
+   "found": 35,
    "candidates": 0,
    "too_old": 6,
    "status": "ok",
@@ -1811,11 +1818,11 @@
    "label": "Mayo Clinic (US)",
    "type": "oracle",
    "checked": "2026-11-30",
-   "found": 197,
+   "found": 196,
    "candidates": 13,
    "too_old": 33,
    "status": "ok",
-   "new_details": 1,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -1850,9 +1857,9 @@
    "label": "Houston Methodist (postdoctoral and clinical research fellows)",
    "type": "board",
    "checked": "2026-11-30",
-   "found": 13,
+   "found": 12,
    "candidates": 0,
-   "too_old": 13,
+   "too_old": 12,
    "status": "ok",
    "new_details": 0,
    "detail_errors": 0
@@ -1892,11 +1899,11 @@
    "label": "MD Anderson Cancer Center",
    "type": "sitemap",
    "checked": "2026-11-30",
-   "found": 410,
+   "found": 404,
    "candidates": 6,
    "too_old": 70,
    "status": "ok",
-   "new_details": 1,
+   "new_details": 0,
    "detail_errors": 0
   },
   {
@@ -1906,11 +1913,11 @@
    "label": "Memorial Sloan Kettering Cancer Center",
    "type": "workday",
    "checked": "2026-11-30",
-   "found": 89,
+   "found": 90,
    "candidates": 1,
    "too_old": 2,
    "status": "ok",
-   "new_details": 1,
+   "new_details": 0,
    "detail_errors": 0
   },
   {

@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_utc": "2026-11-30 08:47 UTC",
+  "generated_utc": "2026-11-30 15:10 UTC",
   "today": "2026-11-30",
   "ai_enabled": true,
-  "ai_calls": 105,
+  "ai_calls": 69,
   "log": [
-   "AI classifier failed on 105 posting(s) (HTTP 401 x105); details are in the GitHub Actions log. Each posting is retried at most 3 times."
+   "AI classifier failed on 69 posting(s) (HTTP 401 x69); details are in the GitHub Actions log. Each posting is retried at most 3 times."
   ],
-  "total": 510
+  "total": 516
  },
  "jobs": {
   "arizona:ux-ats-careersite-4-home-requisition-27590-c-arizona": {
@@ -1350,7 +1350,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -1461,7 +1461,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, mass spectrometry, molecular biology, mouse",
    "active": true
@@ -1510,7 +1510,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, in vivo, microscopy, molecular biology",
    "active": true
@@ -1766,7 +1766,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -1869,7 +1869,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -2089,7 +2089,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Match",
    "reason": "Clinical or dry research; Pulmonary & Critical Care",
    "active": true
@@ -2349,7 +2349,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -3396,7 +3396,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, laboratory techniques, microscopy, mouse",
    "active": true
@@ -6728,7 +6728,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, mouse, proteomic",
    "active": true
@@ -7918,7 +7918,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, mice, molecular biology",
    "active": true
@@ -8220,7 +8220,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -8353,7 +8353,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cryoem, in vivo, microscopy, molecular biology",
    "active": true
@@ -8398,7 +8398,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": true
@@ -8447,7 +8447,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Match",
    "reason": "Clinical or dry research; Pulmonary & Critical Care",
    "active": true
@@ -11203,7 +11203,7 @@
    "rank": 906,
    "source": "mdanderson",
    "source_label": "MD Anderson Cancer Center",
-   "title": "Research Assistant II - GI Medical Oncology",
+   "title": "research assistant ii gi medical oncology",
    "url": "https://jobs.mdanderson.org/search/jobdetails/research-assistant-ii---gi-medical-oncology/aec454a2-b925-4671-bf88-ad099e7c7e5e",
    "location": "Houston",
    "department": "",
@@ -11830,7 +11830,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, molecular biology",
    "active": true
@@ -11875,7 +11875,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, molecular biology",
    "active": true
@@ -11929,7 +11929,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, crispr, elisa",
    "active": true
@@ -11980,7 +11980,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12151,7 +12151,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": true
@@ -12193,7 +12193,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12292,7 +12292,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12450,7 +12450,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12665,7 +12665,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -12711,7 +12711,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12753,7 +12753,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12798,7 +12798,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12848,7 +12848,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, molecular biology, pcr, rt-pcr",
    "active": true
@@ -12894,7 +12894,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12937,7 +12937,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12982,7 +12982,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13029,7 +13029,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: laboratory techniques, mouse, tissue culture",
    "active": true
@@ -13075,7 +13075,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13122,7 +13122,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13170,7 +13170,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: crispr, laboratory techniques, transfection, western blot",
    "active": true
@@ -13217,7 +13217,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13261,9 +13261,100 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
+   "active": true
+  },
+  "miami:R100103372": {
+   "key": "miami:R100103372",
+   "school": "Miami",
+   "rank": 38,
+   "source": "miami",
+   "source_label": "University of Miami",
+   "title": "Research Associate I",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372",
+   "location": "Miami, FL",
+   "department": "",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "Current Employees: \n If you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet . \n The Cooperative Institute for Marine and Atmospheric Studies (CIMAS) at the University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Sciences invites applications for a full-time Research Associate I to work on two Deepwater Horizon (DWH) projects: Lower Trophic Level Monitoring for Barataria Basin and Monitoring the Effects of Coastal Wetland Restoration on Fish and Invertebrates. We are seeking two highly motivated individuals to join \n the Population and Ecosystem Monitoring Division’s Habitat Ecology Branch (HEB) and assist with estuarine fieldwork and sample processing at the National Oceanic and A",
+   "fingerprint": "86266c6268872261",
+   "rules": {
+    "division": "Unclear",
+    "division_source": "none",
+    "research_type": "Clinical or dry research",
+    "wet_terms": [],
+    "dry_terms": [
+     "patients"
+    ],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": false,
+     "md_or_foreign_md_ok": false
+    },
+    "notes": [],
+    "verdict": "Check",
+    "reason": "Clinical or dry research; division: Unclear"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Check",
+   "reason": "Clinical or dry research; division: Unclear",
+   "active": true
+  },
+  "miami:R100103378": {
+   "key": "miami:R100103378",
+   "school": "Miami",
+   "rank": 38,
+   "source": "miami",
+   "source_label": "University of Miami",
+   "title": "Postdoctoral Associate",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Postdoctoral-Associate_R100103378",
+   "location": "Miami, FL",
+   "department": "",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "Current Employees: \n If you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet . \n The Cooperative Institute for Marine and Atmospheric Studies (CIMAS) at the University of Miami, Rosenstiel School of Marine, Atmospheric, and Earth Science invites applications for a Postdoctoral Associate position with the NOAA Fisheries Southeast Fisheries Science Center (SEFSC). Research primarily focuses on developing epigenetic clocks to improve age estimation, stock assessments, and conservation management for key fisheries and protected species. Species of interest include pelagic teleosts and elasmobranchs, such as various species of tuna and sharks. Age estimates derived from these models will support stock ",
+   "fingerprint": "95d470139fbf3633",
+   "rules": {
+    "division": "Unclear",
+    "division_source": "none",
+    "research_type": "Wet lab",
+    "wet_terms": [
+     "library prep",
+     "molecular biology",
+     "wet-lab"
+    ],
+    "dry_terms": [
+     "data analys",
+     "patients",
+     "python",
+     "r"
+    ],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": false,
+     "md_or_foreign_md_ok": false
+    },
+    "notes": [],
+    "verdict": "Excluded",
+    "reason": "Wet-lab signals: library prep, molecular biology, wet-lab"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Excluded",
+   "reason": "Wet-lab signals: library prep, molecular biology, wet-lab",
    "active": true
   },
   "miami:R100103438": {
@@ -13307,7 +13398,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, in vivo, molecular biology",
    "active": true
@@ -14193,7 +14284,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -14989,7 +15080,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -15029,7 +15120,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -15077,7 +15168,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, molecular biology, mouse, murine",
    "active": true
@@ -15755,7 +15846,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Match",
    "reason": "Clinical or dry research; Hematology & Oncology",
    "active": true
@@ -15888,7 +15979,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Match",
    "reason": "Clinical or dry research; Cardiology",
    "active": true
@@ -15930,7 +16021,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -16020,7 +16111,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -16106,9 +16197,139 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Unclear; division: Cardiology",
+   "active": true
+  },
+  "osu:R162976": {
+   "key": "osu:R162976",
+   "school": "Ohio State",
+   "rank": 36,
+   "source": "osu",
+   "source_label": "Ohio State University and Wexner Medical Center",
+   "title": "Post Doctoral Scholar- Microbial Infection and Immunity",
+   "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Post-Doctoral-Scholar--Microbial-Infection-and-Immunity_R162976-1",
+   "location": "College of Medicine/Office of Health Sciences",
+   "department": "",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu . If you have questions while submitting an application, please review these frequently asked questions . \n Current Employees and Students: \n If you are currently employed or enrolled as a student at The Ohio State University, please l og in to Workday to use the internal application process. \n Welcome to The Ohio State University's career site. We invite you to apply to positions of interest. In order to ensure your application is complete, you must complete the following: \n Ensure you have all necessary documents available when starting the application process. You can review the additional job description section on postings for documents that may be required. \n Prior to submitting your application, please review and update (if necessary) the infor",
+   "fingerprint": "76b66e22f71de328",
+   "rules": {
+    "division": "Unclear",
+    "division_source": "none",
+    "research_type": "Mixed or unclear",
+    "wet_terms": [
+     "flow cytometry"
+    ],
+    "dry_terms": [],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": true,
+     "md_or_foreign_md_ok": true
+    },
+    "notes": [],
+    "verdict": "Check",
+    "reason": "Mixed or unclear; division: Unclear"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Check",
+   "reason": "Mixed or unclear; division: Unclear",
+   "active": true
+  },
+  "penn-postdoc:197733": {
+   "key": "penn-postdoc:197733",
+   "school": "Penn",
+   "rank": 5,
+   "source": "penn-postdoc",
+   "source_label": "Penn faculty and postdoc job list, Perelman School of Medicine postdoctoral positions",
+   "title": "Postdoctoral Research - Cancer Biology",
+   "url": "https://apply.interfolio.com/197733",
+   "location": "University of Pennsylvania - Perelman School of Medicine",
+   "department": "Perelman School of Medicine Postdoctoral",
+   "posted": "2026-11-17",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "Department: Perelman School of Medicine Postdoctoral\nundefined page loaded \n Skip to Main Content\n Already have an account?\n Sign In\n Postdoctoral Research - Cancer Biology \n University of Pennsylvania: Postdoctoral Positions: Perelman School of Medicine Postdoctoral\n Location\n University of Pennsylvania - Perelman School of Medicine\n Open Date\n Nov 17, 2026\n Description\n How do chromatin architecture and dynamics regulate the stability of the genome and epigenome? How is this relationship altered in cancer, and how can we exploit it to develop better therapies? The newly established Marin Lab (www.themarinlab.com), located in the Department of Cancer Biology at the Perelman School of Medicine at the University of Pennsylvania, aims to address these questions. We are looking for a skilled and enthusiastic Postdoctoral Researcher to join our team. \n Our lab investigates the relationship b",
+   "fingerprint": "35229eab29b166fc",
+   "rules": {
+    "division": "Hematology & Oncology",
+    "division_source": "department",
+    "research_type": "Wet lab",
+    "wet_terms": [
+     "cell culture",
+     "crispr",
+     "microscopy",
+     "molecular biology"
+    ],
+    "dry_terms": [],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": false,
+     "md_or_foreign_md_ok": false
+    },
+    "notes": [],
+    "verdict": "Excluded",
+    "reason": "Wet-lab signals: cell culture, crispr, microscopy, molecular biology"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Excluded",
+   "reason": "Wet-lab signals: cell culture, crispr, microscopy, molecular biology",
+   "active": true
+  },
+  "penn-postdoc:197737": {
+   "key": "penn-postdoc:197737",
+   "school": "Penn",
+   "rank": 5,
+   "source": "penn-postdoc",
+   "source_label": "Penn faculty and postdoc job list, Perelman School of Medicine postdoctoral positions",
+   "title": "Postdoctoral Fellowship: Molecular dependencies in lung cancer",
+   "url": "https://apply.interfolio.com/197737",
+   "location": "University of Pennsylvania - Perelman School of Medicine",
+   "department": "Perelman School of Medicine Postdoctoral",
+   "posted": "2026-11-17",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "Department: Perelman School of Medicine Postdoctoral\nundefined page loaded \n Skip to Main Content\n Already have an account?\n Sign In\n Postdoctoral Fellowship: Molecular dependencies in lung cancer \n University of Pennsylvania: Postdoctoral Positions: Perelman School of Medicine Postdoctoral\n Location\n University of Pennsylvania - Perelman School of Medicine\n Open Date\n Nov 17, 2026\n Description\n The Feldser Laboratory at Penn Medicine is Recruiting! \n Thanks to a generous philanthropic gift establishing the Yingling Family Lung Cancer Research Fund , we are expanding our research team and seeking motivated postdoctoral fellows to join us at the University of Pennsylvania's Department of Cancer Biology. \n Our laboratory investigates the molecular mechanisms that drive lung cancer development and therapeutic response, with a particular emphasis on uncovering oncogene-dependent vulnerabilit",
+   "fingerprint": "df01984379a7b34e",
+   "rules": {
+    "division": "Pulmonary & Critical Care",
+    "division_source": "department",
+    "research_type": "Wet lab",
+    "wet_terms": [
+     "molecular biology",
+     "mouse"
+    ],
+    "dry_terms": [],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": false,
+     "md_or_foreign_md_ok": false
+    },
+    "notes": [],
+    "verdict": "Excluded",
+    "reason": "Wet-lab signals: molecular biology, mouse"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Excluded",
+   "reason": "Wet-lab signals: molecular biology, mouse",
    "active": true
   },
   "psu-staff:REQ_0000083667": {
@@ -16366,7 +16587,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, molecular biology",
    "active": true
@@ -18328,7 +18549,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -18629,9 +18850,9 @@
    "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Research-Assistant_R-098922-1",
    "location": "College Station, TX",
    "department": "",
-   "posted": "2026-11-20",
+   "posted": "2026-11-30",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "snippet": "Job Title \n Research Assistant \n Agency \n Texas A&M University \n Department \n Biology \n Proposed Minimum Salary \n Commensurate \n Job Location \n College Station, Texas \n Job Type \n Staff \n Job Description \n Here’s a Glimpse of the Job \n The Research Assistant provides skilled technical support in research. The selected candidate will assist with phases of research projects, including developing and troubleshooting research protocols, performing research experiments and supporting lab and field personnel both on campus and in the field. \n Opportunities to Contribute \n Assist in animal husbandry of diverse marine invertebrates, including water quality testing and manipulation of water chemistry parameters. \n Establish and maintain marine bacterial and algal cultures using standard microbiology techniques. \n Provide expertise on experiments utilizing minarine pathogens for invertebrate host ",
    "fingerprint": "dfa347029f036945",
    "rules": {
@@ -18659,10 +18880,10 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
-   "active": false
+   "active": true
   },
   "tamu:R-098972": {
    "key": "tamu:R-098972",
@@ -18951,7 +19172,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -18996,7 +19217,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -19275,6 +19496,55 @@
    "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, cloning, facs, in vivo",
+   "active": true
+  },
+  "tulane-academic:2375": {
+   "key": "tulane-academic:2375",
+   "school": "Tulane",
+   "rank": 46,
+   "source": "tulane-academic",
+   "source_label": "Tulane University (academic and postdoc)",
+   "title": "Postdoctoral Fellow",
+   "url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2375",
+   "location": "New Orleans, LA, United States",
+   "department": "SOM AAU - Biochemistry",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "snippet": "The Postdoctoral Fellow for the Department of Biochemistry and Molecular Biology will be responsible for developing mechanism-based new technologies and approaches to detect and measure biomarkers associated with important human diseases and to employ these methods to analyze samples from animal models of human disease and human subjects to test and validate their performance.\nREQUIRED KNOWLEDGE, SKILLS, ABILITIES/COMPETENCIES TYPICALLY NEEDED TO PERFORM THIS JOB SUCCESSFULLY: \n Proficient research skills and the ability to perform nanomaterial design and fabrication, biosensor development, cell culture, standard molecular biology techniques, protein and exosome isolation, microfluidic device design, fabrication and testing, or other such related experimental techniques. \n Strong computer skills, including an advanced working knowledge of Microsoft Word, Excel, and/or Power Point softwar",
+   "fingerprint": "c800bc641bb86519",
+   "rules": {
+    "division": "Not Internal Medicine",
+    "division_source": "department",
+    "research_type": "Wet lab",
+    "wet_terms": [
+     "animal model",
+     "cell culture",
+     "molecular biology",
+     "single-cell"
+    ],
+    "dry_terms": [
+     "biostatistic",
+     "data analys",
+     "human subjects"
+    ],
+    "flags": {
+     "citizenship_required": false,
+     "no_sponsorship": false,
+     "sponsorship_mentioned": false,
+     "phd_only": false,
+     "md_or_foreign_md_ok": false
+    },
+    "notes": [],
+    "verdict": "Excluded",
+    "reason": "Wet-lab signals: animal model, cell culture, molecular biology, single-cell"
+   },
+   "ai": null,
+   "evaluated": true,
+   "title_only": false,
+   "ai_attempts": 1,
+   "verdict": "Excluded",
+   "reason": "Wet-lab signals: animal model, cell culture, molecular biology, single-cell",
    "active": true
   },
   "tulane:2363": {
@@ -20568,7 +20838,7 @@
    "department": "16400100 - LS-PSYCHOLOGY-GENERAL",
    "posted": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "snippet": "Department: 16400100 - LS-PSYCHOLOGY-GENERAL\nResearch Assistant I",
    "fingerprint": "0f8548a8ba11dc25",
    "rules": {
@@ -20595,7 +20865,7 @@
    "verdict": "Other dept",
    "reason": "Department 16400100 - LS-PSYCHOLOGY-GENERAL is outside the medical school.",
    "skip_ai": true,
-   "active": false
+   "active": true
   },
   "ufl:en-us-job-542026-postdoctoral-associate-in-carbohydrate-chemistry": {
    "key": "ufl:en-us-job-542026-postdoctoral-associate-in-carbohydrate-chemistry",
@@ -22527,7 +22797,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -25196,7 +25466,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Rheumatology & Immunology",
    "active": true
@@ -26597,7 +26867,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: elispot, facs, flow cytometry, laboratory techniques",
    "active": true
@@ -26639,7 +26909,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -26688,7 +26958,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, laboratory techniques, mouse",
    "active": true
@@ -26735,7 +27005,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, mouse, tissue culture",
    "active": true
@@ -26787,7 +27057,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, elispot, flow cytometry, immunohistochemistry",
    "active": true
@@ -26834,7 +27104,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -27487,7 +27757,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -27599,7 +27869,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, biochemical assay, cell culture, cloning",
    "active": true
@@ -27642,7 +27912,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 2,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -27752,7 +28022,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 3,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -28912,7 +29182,7 @@
   },
   "uhhospitals:23854351": {
    "posted": "2026-10-28",
-   "seen": "2026-11-29"
+   "seen": "2026-11-30"
   },
   "umich:job-detail-283839-postdoctoral-research-fellow-tai-lab-lsa-biophysics": {
    "posted": "2026-11-03",
