@@ -30,6 +30,7 @@ search_terms:
 # Stage 1: a job title must match one of these (case-insensitive regular expressions) ...
 title_include:
   - 'post[- ]?doc'
+  - 'posdoc'          # a common misspelling seen in real postings
   - 'post[- ]?doctoral'
   - 'research fellow'
   - '\bfellow\b.*research|research.*\bfellow\b'

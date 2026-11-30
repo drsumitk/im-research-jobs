@@ -79,10 +79,18 @@ schools:
         tenant: upenn
         site: careers-at-penn
       - id: penn-postdoc
-        label: Penn Biomedical Postdoctoral Programs job list
-        type: manual
-        url: https://www.med.upenn.edu/postdoc/bpp-jobs
-        reason: Postdoc office list; could not be checked for automated reading, so it is linked for a manual look.
+        label: Penn faculty and postdoc job list, Perelman School of Medicine postdoctoral positions
+        type: rendered    # the list is on the page; the Interfolio job pages are built with JavaScript
+        url: https://facultyjobs.upenn.edu/
+        wait_for: li.ap-job-item
+        row: 'li.ap-job-item[data-dept="Perelman School of Medicine Postdoctoral"]'
+        link: span.ap-job-title a
+        title: span.ap-job-title a
+        dept: span.ap-job-unit
+        location: span.ap-job-location
+        date: span.ap-job-open-date
+        detail: body
+        detail_date_label: 'Open Date'
 
   - rank: 6
     name: Pittsburgh

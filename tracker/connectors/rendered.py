@@ -35,6 +35,8 @@ def search(http, src, terms, title_ok):
                     break
                 if j.key in known or not title_ok(j.title):
                     continue
+                if src.get("_recent") and j.posted and not src["_recent"](j.posted):
+                    continue  # the list date already shows it is outside the window
                 html, _ = br.render(j.url, wait_for=src.get("detail"))
                 board.parse_detail(html, j, src)
                 done += 1

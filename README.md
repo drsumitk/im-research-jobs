@@ -12,7 +12,7 @@ US medical schools ranked by NIH funding for Internal Medicine (BRIMR 2025, `con
 | 2 | UCSF | Oracle, UC Recruit | |
 | 3 | Johns Hopkins | Eightfold | |
 | 4 | Columbia | | Staff site (bot protection), academic jobs (PeopleAdmin) |
-| 5 | Penn | Workday | Postdoc programs job list |
+| 5 | Penn | Workday; Perelman School of Medicine postdoctoral positions on the Penn faculty and postdoc job list (Interfolio pages read in a headless browser) | |
 | 6 | Pittsburgh | | Staff site (login), postdoc job site |
 | 7 | WashU | Workday | |
 | 8 | Duke | SuccessFactors | |
