@@ -293,7 +293,16 @@ def apply_ai(records, profile, log):
     budget = int(ai.get("max_calls_per_run", 150))
     used = errors = 0
     causes = Counter()
+    key_rejected = False
+
+    def rejected(e):
+        """HTTP 401/403: the API key is invalid, expired or revoked. Not the posting's fault, so the
+        attempt is not counted and the AI steps stop for this run."""
+        return str(getattr(e, "category", "")) in ("HTTP 401", "HTTP 403")
+
     for rec in records.values():
+        if key_rejected:
+            break
         if used >= budget:
             log.append(f"AI budget of {budget} calls reached; remaining jobs are classified on the next run.")
             break
@@ -307,6 +316,10 @@ def apply_ai(records, profile, log):
         except Exception as e:
             # Full detail goes to the private Actions log; the public page gets only the cause category.
             print(f"AI error on {rec['key']}: {e}", file=sys.stderr)
+            if rejected(e):
+                rec["ai_attempts"] -= 1
+                key_rejected = True
+                continue
             errors += 1
             causes[getattr(e, "category", type(e).__name__)] += 1
             continue
@@ -320,8 +333,10 @@ def apply_ai(records, profile, log):
     review_model = ai.get("review_model")
     review_budget = int(ai.get("max_review_calls_per_run", 0))
     reviewed = 0
-    if review_model and review_budget:
+    if review_model and review_budget and not key_rejected:
         for rec in records.values():
+            if key_rejected:
+                break
             if reviewed >= review_budget:
                 log.append(f"Review budget of {review_budget} calls reached; remaining borderline postings "
                            "are re-checked on the next run.")
@@ -335,6 +350,10 @@ def apply_ai(records, profile, log):
                                         title_only=_title_only(rec))
             except Exception as e:
                 print(f"AI review error on {rec['key']}: {e}", file=sys.stderr)
+                if rejected(e):
+                    rec["review_attempts"] -= 1
+                    key_rejected = True
+                    continue
                 errors += 1
                 causes["review " + str(getattr(e, "category", type(e).__name__))] += 1
                 continue
@@ -349,9 +368,11 @@ def apply_ai(records, profile, log):
             rec["reason"] = res.get("reason", "")
     looked = 0
     find_budget = int(ai.get("max_find_calls_per_run", 0))
-    if ai.get("lookup_model") and find_budget:
+    if ai.get("lookup_model") and find_budget and not key_rejected:
         finds = 0
         for rec in records.values():
+            if key_rejected:
+                break
             if finds >= find_budget:
                 log.append(f"Find-the-posting budget of {find_budget} reached; the rest are searched on the next run.")
                 break
@@ -363,6 +384,10 @@ def apply_ai(records, profile, log):
                 res = classify.find_posting(_job_of(rec), profile, rec.get("school", ""), model=ai["lookup_model"])
             except Exception as e:
                 print(f"AI find-posting error on {rec['key']}: {e}", file=sys.stderr)
+                if rejected(e):
+                    rec["find_attempts"] -= 1
+                    key_rejected = True
+                    continue
                 errors += 1
                 causes["find " + str(getattr(e, "category", type(e).__name__))] += 1
                 continue
@@ -379,8 +404,10 @@ def apply_ai(records, profile, log):
             rec["verdict"] = group_of(rec)
         looked += finds
     lookup_model, lookup_budget = ai.get("lookup_model"), int(ai.get("max_lookup_calls_per_run", 0))
-    if lookup_model and lookup_budget:
+    if lookup_model and lookup_budget and not key_rejected:
         for rec in records.values():
+            if key_rejected:
+                break
             if looked >= lookup_budget:
                 log.append(f"Lab lookup budget of {lookup_budget} reached; the rest are looked up on the next run.")
                 break
@@ -392,6 +419,10 @@ def apply_ai(records, profile, log):
                 res = classify.lab_lookup(_job_of(rec), profile, rec.get("school", ""), model=lookup_model)
             except Exception as e:
                 print(f"AI lab lookup error on {rec['key']}: {e}", file=sys.stderr)
+                if rejected(e):
+                    rec["lookup_attempts"] -= 1
+                    key_rejected = True
+                    continue
                 errors += 1
                 causes["lookup " + str(getattr(e, "category", type(e).__name__))] += 1
                 continue
@@ -404,6 +435,10 @@ def apply_ai(records, profile, log):
             rec["ai"] = res
             rec["verdict"] = group_of(rec)
             rec["reason"] = res.get("reason", "")
+    if key_rejected:
+        log.append("Claude API key rejected (HTTP 401/403): it has expired or been revoked. AI steps are paused, "
+                   "postings are sorted by keyword rules only, and they are classified once a new key is saved "
+                   "as the ANTHROPIC_API_KEY secret.")
     if errors:
         by_cause = ", ".join(f"{c} x{n}" for c, n in causes.most_common())
         log.append(f"AI classifier failed on {errors} posting(s) ({by_cause}); details are in the GitHub "

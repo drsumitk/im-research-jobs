@@ -215,3 +215,20 @@ def test_title_only_posting_is_searched_once_then_goes_to_title_only_tab(monkeyp
     assert records["c"]["verdict"] == "Check"  # full text was read: stays in Needs a look
     run.apply_ai(records, PROFILE, [])
     assert len(finds) == 2  # each title-only posting is searched once
+
+
+def test_rejected_api_key_pauses_ai_without_using_up_attempts(monkeypatch):
+    monkeypatch.setattr(classify, "available", lambda: True)
+    calls = []
+
+    def fake(job, profile, session=None, **kw):
+        calls.append(job.title)
+        raise classify.ClassifyError("HTTP 401", "invalid x-api-key")
+
+    monkeypatch.setattr(classify, "classify", fake)
+    records = {k: rec(k) for k in ("a", "b", "c")}
+    log = []
+    run.apply_ai(records, PROFILE, log)
+    assert len(calls) == 1  # stops at the first rejection
+    assert all(int(r.get("ai_attempts", 0)) == 0 for r in records.values())
+    assert any("API key rejected" in line for line in log)
