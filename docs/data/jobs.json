@@ -341,7 +341,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -444,7 +444,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -664,7 +664,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: in vivo, molecular biology, rodent, stem cell",
    "active": true
@@ -706,7 +706,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -757,7 +757,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, cloning, elisa",
    "active": true
@@ -805,7 +805,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: bench research, crispr, in vivo, molecular biology",
    "active": true
@@ -847,7 +847,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -898,7 +898,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: bench research, crispr, in vivo, ipsc",
    "active": true
@@ -1074,7 +1074,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -1305,7 +1305,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Cardiology",
    "active": true
@@ -1350,7 +1350,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -1461,7 +1461,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, mass spectrometry, molecular biology, mouse",
    "active": true
@@ -1510,7 +1510,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, in vivo, microscopy, molecular biology",
    "active": true
@@ -1613,7 +1613,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -1663,7 +1663,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, crispr, flow cytometry, in vivo",
    "active": true
@@ -1766,7 +1766,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -1869,7 +1869,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -2089,7 +2089,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Pulmonary & Critical Care",
    "active": true
@@ -2136,7 +2136,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, proteomic",
    "active": true
@@ -2305,7 +2305,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, confocal, elisa, immunohistochemistry",
    "active": true
@@ -2349,7 +2349,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -2706,7 +2706,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -2751,7 +2751,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -2796,7 +2796,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: molecular biology, zebrafish",
    "active": true
@@ -3256,7 +3256,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -3305,7 +3305,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -3349,7 +3349,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -3396,7 +3396,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, laboratory techniques, microscopy, mouse",
    "active": true
@@ -4330,7 +4330,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Hematology & Oncology",
    "active": true
@@ -4375,7 +4375,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -4421,7 +4421,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Pulmonary & Critical Care",
    "active": false
@@ -4464,7 +4464,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: mass spectrometry, mouse",
    "active": true
@@ -4576,7 +4576,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, cloning, crispr, elisa",
    "active": true
@@ -4620,7 +4620,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cryoem, cryoet, microscopy",
    "active": true
@@ -4775,7 +4775,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -4817,7 +4817,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -5254,7 +5254,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, molecular biology, mouse",
    "active": true
@@ -5294,7 +5294,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -5620,7 +5620,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -6222,7 +6222,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: flow cytometry, mice, mouse, pcr",
    "active": true
@@ -6268,7 +6268,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -6622,7 +6622,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: molecular biology, rna-seq",
    "active": true
@@ -6728,7 +6728,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, mouse, proteomic",
    "active": true
@@ -6842,7 +6842,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: crispr, flow cytometry, molecular biology, mouse",
    "active": true
@@ -6941,7 +6941,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -7168,7 +7168,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, in vivo, molecular biology, mouse",
    "active": true
@@ -7334,7 +7334,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -7447,7 +7447,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, immunohistochemistry, laboratory techniques, microscopy",
    "active": true
@@ -7492,7 +7492,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, in vivo, molecular biology, mouse",
    "active": true
@@ -7541,7 +7541,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: flow cytometry, in vivo, molecular biology, murine",
    "active": true
@@ -7590,7 +7590,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, confocal, elisa, facs",
    "active": true
@@ -7809,7 +7809,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -7918,7 +7918,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, mice, molecular biology",
    "active": true
@@ -8079,7 +8079,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Infectious Diseases",
    "active": true
@@ -8128,7 +8128,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Hematology & Oncology",
    "active": true
@@ -8173,7 +8173,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -8220,7 +8220,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -8263,7 +8263,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -8306,7 +8306,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -8353,7 +8353,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cryoem, in vivo, microscopy, molecular biology",
    "active": true
@@ -8398,7 +8398,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": true
@@ -8447,7 +8447,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Pulmonary & Critical Care",
    "active": true
@@ -9511,7 +9511,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: facs, flow cytometry",
    "active": true
@@ -9912,7 +9912,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -9954,7 +9954,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -9996,7 +9996,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": false
@@ -10038,7 +10038,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -10209,7 +10209,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, mouse",
    "active": false
@@ -10374,7 +10374,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Hematology & Oncology",
    "active": false
@@ -10608,7 +10608,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, molecular biology, mouse",
    "active": false
@@ -10661,7 +10661,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: elisa, flow cytometry, immunohistochemistry, mouse",
    "active": true
@@ -10714,7 +10714,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, cloning, crispr",
    "active": false
@@ -11009,7 +11009,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, molecular biology, mouse",
    "active": false
@@ -11240,7 +11240,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, mouse",
    "active": true
@@ -11293,7 +11293,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, cloning, crispr",
    "active": false
@@ -11343,7 +11343,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, molecular biology, mouse",
    "active": false
@@ -11392,7 +11392,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": false
@@ -11438,7 +11438,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, laboratory techniques, molecular biology, mouse",
    "active": false
@@ -11663,7 +11663,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, molecular biology, tissue culture",
    "active": false
@@ -11830,7 +11830,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, molecular biology",
    "active": true
@@ -11875,7 +11875,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, molecular biology",
    "active": true
@@ -11929,7 +11929,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, crispr, elisa",
    "active": true
@@ -11980,7 +11980,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12151,7 +12151,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": true
@@ -12193,7 +12193,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12292,7 +12292,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12450,7 +12450,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12665,7 +12665,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -12711,7 +12711,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12753,7 +12753,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12798,7 +12798,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -12848,7 +12848,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, molecular biology, pcr, rt-pcr",
    "active": true
@@ -12894,7 +12894,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12937,7 +12937,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -12982,7 +12982,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13029,7 +13029,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: laboratory techniques, mouse, tissue culture",
    "active": true
@@ -13075,7 +13075,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13122,7 +13122,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13170,7 +13170,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: crispr, laboratory techniques, transfection, western blot",
    "active": true
@@ -13217,7 +13217,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -13261,7 +13261,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -13303,7 +13303,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -13352,7 +13352,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: library prep, molecular biology, wet-lab",
    "active": true
@@ -13398,7 +13398,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, in vivo, molecular biology",
    "active": true
@@ -13446,7 +13446,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, in vivo, mouse, single cell",
    "active": true
@@ -13494,7 +13494,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, in vivo, mouse, single cell",
    "active": true
@@ -14136,7 +14136,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Hematology & Oncology",
    "active": true
@@ -14239,7 +14239,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Gastroenterology & Hepatology",
    "active": true
@@ -14284,7 +14284,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -14329,7 +14329,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: microscopy, mouse",
    "active": true
@@ -14625,7 +14625,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: ipsc, molecular biology, organoid, stem cell",
    "active": true
@@ -14676,7 +14676,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, immunohistochemistry, ipsc",
    "active": true
@@ -14721,7 +14721,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: ipsc, molecular biology",
    "active": true
@@ -14938,7 +14938,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -14987,7 +14987,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -15029,7 +15029,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -15080,7 +15080,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -15120,7 +15120,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -15168,7 +15168,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, molecular biology, mouse, murine",
    "active": true
@@ -15271,7 +15271,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: molecular biology, zebrafish",
    "active": true
@@ -15370,7 +15370,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -15410,7 +15410,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -15450,7 +15450,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Infectious Diseases",
    "active": false
@@ -15846,7 +15846,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Hematology & Oncology",
    "active": true
@@ -15894,7 +15894,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -15936,7 +15936,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -15979,7 +15979,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Cardiology",
    "active": true
@@ -16021,7 +16021,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -16069,7 +16069,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Hematology & Oncology",
    "active": true
@@ -16111,7 +16111,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -16157,7 +16157,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "PhD appears required with no MD alternative",
    "active": false
@@ -16197,7 +16197,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Cardiology",
    "active": true
@@ -16239,7 +16239,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -16284,7 +16284,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, crispr, microscopy, molecular biology",
    "active": true
@@ -16327,7 +16327,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: molecular biology, mouse",
    "active": true
@@ -16373,7 +16373,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -16541,7 +16541,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, elisa, flow cytometry",
    "active": true
@@ -16587,7 +16587,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, molecular biology",
    "active": true
@@ -17606,7 +17606,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, ipsc, mass spectrometry, proteomic",
    "active": true
@@ -18358,7 +18358,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -18462,7 +18462,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -18509,7 +18509,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: confocal, in vivo, molecular biology, mouse",
    "active": false
@@ -18549,7 +18549,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -18835,7 +18835,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Geriatrics & Palliative",
    "active": true
@@ -18880,7 +18880,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -18928,7 +18928,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -18968,7 +18968,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -19008,7 +19008,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -19048,7 +19048,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -19088,7 +19088,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -19128,7 +19128,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -19172,7 +19172,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -19217,7 +19217,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -19267,7 +19267,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: confocal, in vivo, laboratory techniques, microscopy",
    "active": true
@@ -19493,7 +19493,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, cloning, facs, in vivo",
    "active": true
@@ -19542,7 +19542,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, cell culture, molecular biology, single-cell",
    "active": true
@@ -19582,7 +19582,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -19632,7 +19632,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, pcr, proteomic, rna-seq",
    "active": true
@@ -19734,7 +19734,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -19776,7 +19776,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Endocrinology",
    "active": true
@@ -20175,7 +20175,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -20222,7 +20222,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, murine, stem cell",
    "active": true
@@ -20384,7 +20384,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -21068,7 +21068,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": true,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -21108,7 +21108,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": true,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -21442,7 +21442,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -21482,7 +21482,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Unclear",
    "active": true
@@ -21772,7 +21772,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: rna-seq, single-cell",
    "active": true
@@ -21872,7 +21872,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -22522,7 +22522,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Unclear",
    "active": true
@@ -22797,7 +22797,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "States no visa sponsorship",
    "active": true
@@ -22968,7 +22968,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: immunohistochemistry, pcr, rodent, wet lab",
    "active": true
@@ -23012,7 +23012,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -23056,7 +23056,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -23099,7 +23099,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cloning, protein purification",
    "active": true
@@ -23683,7 +23683,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Hematology & Oncology",
    "active": true
@@ -23726,7 +23726,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -23769,7 +23769,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -23932,7 +23932,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, molecular biology",
    "active": true
@@ -24087,7 +24087,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -24127,7 +24127,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": false
@@ -24230,7 +24230,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division guessed from the description: Geriatrics & Palliative",
    "active": true
@@ -24279,7 +24279,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 1,
+   "ai_attempts": 0,
    "verdict": "Match",
    "reason": "Clinical or dry research; Endocrinology",
    "active": false
@@ -24319,7 +24319,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: General Internal Medicine",
    "active": true
@@ -24796,7 +24796,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: ipsc, rna-seq, single-cell",
    "active": true
@@ -25361,7 +25361,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: mice, mouse",
    "active": true
@@ -25466,7 +25466,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Mixed or unclear; division: Rheumatology & Immunology",
    "active": true
@@ -26076,7 +26076,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: microscopy, molecular biology, protein purification",
    "active": true
@@ -26125,7 +26125,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": false
@@ -26663,7 +26663,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -26712,7 +26712,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -26766,7 +26766,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, crispr, laboratory techniques, molecular biology",
    "active": true
@@ -26818,7 +26818,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, crispr, ipsc, laboratory techniques",
    "active": true
@@ -26867,7 +26867,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: elispot, facs, flow cytometry, laboratory techniques",
    "active": true
@@ -26909,7 +26909,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -26958,7 +26958,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, laboratory techniques, mouse",
    "active": true
@@ -27005,7 +27005,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, flow cytometry, mouse, tissue culture",
    "active": true
@@ -27057,7 +27057,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: cell culture, elispot, flow cytometry, immunohistochemistry",
    "active": true
@@ -27104,7 +27104,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -27668,7 +27668,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: crispr, molecular biology, mouse, qpcr",
    "active": true
@@ -27708,7 +27708,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Unclear; division: Infectious Diseases",
    "active": true
@@ -27757,7 +27757,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -27869,7 +27869,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Excluded",
    "reason": "Wet-lab signals: animal model, biochemical assay, cell culture, cloning",
    "active": true
@@ -27912,7 +27912,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 2,
+   "ai_attempts": 0,
    "verdict": "Check",
    "reason": "Clinical or dry research; division: Unclear",
    "active": true
@@ -28022,7 +28022,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
@@ -28073,7 +28073,7 @@
    "ai": null,
    "evaluated": true,
    "title_only": false,
-   "ai_attempts": 3,
+   "ai_attempts": 0,
    "verdict": "Other dept",
    "reason": "Department does not look like Internal Medicine",
    "active": true
