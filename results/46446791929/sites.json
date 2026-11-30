@@ -1,0 +1,80 @@
+[
+ {
+  "label": "ifo-robots",
+  "url": "https://apply.interfolio.com/robots.txt",
+  "status": "error",
+  "note": "FetchError: HTTP 403 from apply.interfolio.com/robots.txt"
+ },
+ {
+  "label": "ifo-job",
+  "url": "https://apply.interfolio.com/195422",
+  "rendered": true,
+  "status": "ok",
+  "final": "https://apply.interfolio.com/195422",
+  "length": 546196,
+  "title": "Apply - Interfolio",
+  "text_length": 7047,
+  "links": [
+   {
+    "text": "Skip to Main Content",
+    "href": "https://apply.interfolio.com/195422"
+   },
+   {
+    "text": "",
+    "href": "http://interfolio.com"
+   },
+   {
+    "text": "Sign In",
+    "href": "https://account.interfolio.com/login"
+   },
+   {
+    "text": "Apply Now",
+    "href": "https://dossier.interfolio.com/apply/195422"
+   },
+   {
+    "text": "Support",
+    "href": "https://product-help.interfolio.com/"
+   },
+   {
+    "text": "Careers",
+    "href": "https://www.interfolio.com/careers/"
+   },
+   {
+    "text": "Accessibility Policy",
+    "href": "https://www.interfolio.com/accessibility-policy/"
+   },
+   {
+    "text": "Privacy Policy",
+    "href": "https://www.interfolio.com/privacy/"
+   },
+   {
+    "text": "Terms of Service",
+    "href": "https://www.interfolio.com/terms/"
+   },
+   {
+    "text": "Cookie settings",
+    "href": "https://apply.interfolio.com/195422"
+   },
+   {
+    "text": "Cookie Policy",
+    "href": "https://www.elsevier.com/legal/cookienotice"
+   },
+   {
+    "text": "Cookie Policy",
+    "href": "https://www.elsevier.com/legal/cookienotice"
+   },
+   {
+    "text": "Google Ad-Tech Vendors",
+    "href": "https://support.google.com/admanager/answer/9012903"
+   },
+   {
+    "text": "Privacy Policy",
+    "href": "https://www.elsevier.com/legal/privacy-policy"
+   },
+   {
+    "text": "",
+    "href": "https://www.onetrust.com/products/cookie-consent/"
+   }
+  ]
+ }
+]
