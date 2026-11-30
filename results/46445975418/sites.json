@@ -1,0 +1,1943 @@
+[
+ {
+  "label": "penn-bpp",
+  "url": "https://www.med.upenn.edu/postdoc/bpp-jobs",
+  "status": 200,
+  "length": 653293,
+  "final": "https://facultyjobs.upenn.edu/#postdoctoral-positions",
+  "title": "Penn Faculty Jobs | Search Jobs",
+  "ats": {
+   "interfolio": [
+    "https://apply.interfolio.com/128348",
+    "https://apply.interfolio.com/129983",
+    "https://apply.interfolio.com/134147",
+    "https://apply.interfolio.com/141297",
+    "https://apply.interfolio.com/141400"
+   ]
+  },
+  "job_links": [
+   {
+    "text": "Skip to main content",
+    "href": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content"
+   },
+   {
+    "text": "Faculty Jobs",
+    "href": "https://facultyjobs.upenn.edu/node/453"
+   },
+   {
+    "text": "school faculty affairs contacts",
+    "href": "https://faculty.upenn.edu/wp-content/uploads/Contact-list-for-Job-board.pdf"
+   },
+   {
+    "text": "Careers at Penn",
+    "href": "https://www.hr.upenn.edu/PennHR/careers-at-penn"
+   },
+   {
+    "text": "Moon Family Postdoctoral Fellowship, 2026-27",
+    "href": "https://apply.interfolio.com/177884"
+   },
+   {
+    "text": "McNeil Center Barra Postdoctoral Fellowship (24 months)",
+    "href": "https://apply.interfolio.com/171764"
+   },
+   {
+    "text": "Causal Inference Postdoctoral Researchers - Center for Causal Inference",
+    "href": "https://apply.interfolio.com/195422"
+   },
+   {
+    "text": "Liver Cancer and Ultrasound Imaging Postdoc Fellowship",
+    "href": "https://apply.interfolio.com/191056"
+   },
+   {
+    "text": "Postdoc fellow \u2013 CRISPR screens in hematopoietic stem cells to study replication",
+    "href": "https://apply.interfolio.com/189184"
+   },
+   {
+    "text": "Postdoc fellows in cancer immunology and cardiovascular biology",
+    "href": "https://apply.interfolio.com/186048"
+   },
+   {
+    "text": "Postdoctoral Fellow",
+    "href": "https://apply.interfolio.com/191001"
+   },
+   {
+    "text": "Postdoctoral Fellow - Reproductive Biology",
+    "href": "https://apply.interfolio.com/183045"
+   },
+   {
+    "text": "Postdoctoral Fellow in Cancer Biology",
+    "href": "https://apply.interfolio.com/175330"
+   },
+   {
+    "text": "Postdoctoral Fellow in computational neuroimaging",
+    "href": "https://apply.interfolio.com/182811"
+   },
+   {
+    "text": "Postdoctoral Fellow in Social and Psychological Wellbeing and Aging at the Unive",
+    "href": "https://apply.interfolio.com/195388"
+   },
+   {
+    "text": "Postdoctoral Fellow \u2013 Bone Marrow Adipocyte Biology and Maternal Skeletal Health",
+    "href": "https://apply.interfolio.com/196281"
+   },
+   {
+    "text": "Postdoctoral Fellowship in Community-based Implementation Research",
+    "href": "https://apply.interfolio.com/196851"
+   },
+   {
+    "text": "Postdoctoral Fellowship: Molecular dependencies in lung cancer",
+    "href": "https://apply.interfolio.com/197737"
+   },
+   {
+    "text": "Postdoctoral Fellowships in AI & Medical Imaging",
+    "href": "https://apply.interfolio.com/183891"
+   },
+   {
+    "text": "Postdoctoral Position in Cancer Metabolism and Molecular Imaging",
+    "href": "https://apply.interfolio.com/196026"
+   },
+   {
+    "text": "Postdoctoral Position in In Vivo Analysis of Basal Ganglia Circuit Function",
+    "href": "https://apply.interfolio.com/180242"
+   },
+   {
+    "text": "Postdoctoral Position in Physiology and Regeneration",
+    "href": "https://apply.interfolio.com/189959"
+   },
+   {
+    "text": "Postdoctoral Positions in Functional Transcriptomics, Cell Signaling, and Cancer",
+    "href": "https://apply.interfolio.com/196441"
+   },
+   {
+    "text": "Postdoctoral Research - Cancer Biology",
+    "href": "https://apply.interfolio.com/197733"
+   },
+   {
+    "text": "Postdoctoral Researcher - Health Services and Health Economics Research",
+    "href": "https://apply.interfolio.com/190196"
+   }
+  ],
+  "followed": [
+   {
+    "url": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "final": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "status": 200,
+    "ats": {
+     "interfolio": [
+      "https://apply.interfolio.com/128348",
+      "https://apply.interfolio.com/129983",
+      "https://apply.interfolio.com/134147",
+      "https://apply.interfolio.com/141297",
+      "https://apply.interfolio.com/141400"
+     ]
+    }
+   },
+   {
+    "url": "https://facultyjobs.upenn.edu/node/453",
+    "final": "https://facultyjobs.upenn.edu/node/453",
+    "status": 200,
+    "ats": {}
+   },
+   {
+    "url": "https://www.hr.upenn.edu/PennHR/careers-at-penn",
+    "final": "https://www.hr.upenn.edu/PennHR/careers-at-penn",
+    "status": 200,
+    "ats": {}
+   },
+   {
+    "url": "https://apply.interfolio.com/177884",
+    "final": "https://apply.interfolio.com/177884",
+    "status": 200,
+    "ats": {}
+   }
+  ]
+ },
+ {
+  "label": "penn-faculty",
+  "url": "https://facultyjobs.upenn.edu/",
+  "status": 200,
+  "length": 653293,
+  "final": "https://facultyjobs.upenn.edu/",
+  "title": "Penn Faculty Jobs | Search Jobs",
+  "ats": {
+   "interfolio": [
+    "https://apply.interfolio.com/128348",
+    "https://apply.interfolio.com/129983",
+    "https://apply.interfolio.com/134147",
+    "https://apply.interfolio.com/141297",
+    "https://apply.interfolio.com/141400"
+   ]
+  },
+  "job_links": [
+   {
+    "text": "Skip to main content",
+    "href": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content"
+   },
+   {
+    "text": "Faculty Jobs",
+    "href": "https://facultyjobs.upenn.edu/node/453"
+   },
+   {
+    "text": "school faculty affairs contacts",
+    "href": "https://faculty.upenn.edu/wp-content/uploads/Contact-list-for-Job-board.pdf"
+   },
+   {
+    "text": "Careers at Penn",
+    "href": "https://www.hr.upenn.edu/PennHR/careers-at-penn"
+   },
+   {
+    "text": "Moon Family Postdoctoral Fellowship, 2026-27",
+    "href": "https://apply.interfolio.com/177884"
+   },
+   {
+    "text": "McNeil Center Barra Postdoctoral Fellowship (24 months)",
+    "href": "https://apply.interfolio.com/171764"
+   },
+   {
+    "text": "Causal Inference Postdoctoral Researchers - Center for Causal Inference",
+    "href": "https://apply.interfolio.com/195422"
+   },
+   {
+    "text": "Liver Cancer and Ultrasound Imaging Postdoc Fellowship",
+    "href": "https://apply.interfolio.com/191056"
+   },
+   {
+    "text": "Postdoc fellow \u2013 CRISPR screens in hematopoietic stem cells to study replication",
+    "href": "https://apply.interfolio.com/189184"
+   },
+   {
+    "text": "Postdoc fellows in cancer immunology and cardiovascular biology",
+    "href": "https://apply.interfolio.com/186048"
+   },
+   {
+    "text": "Postdoctoral Fellow",
+    "href": "https://apply.interfolio.com/191001"
+   },
+   {
+    "text": "Postdoctoral Fellow - Reproductive Biology",
+    "href": "https://apply.interfolio.com/183045"
+   },
+   {
+    "text": "Postdoctoral Fellow in Cancer Biology",
+    "href": "https://apply.interfolio.com/175330"
+   },
+   {
+    "text": "Postdoctoral Fellow in computational neuroimaging",
+    "href": "https://apply.interfolio.com/182811"
+   },
+   {
+    "text": "Postdoctoral Fellow in Social and Psychological Wellbeing and Aging at the Unive",
+    "href": "https://apply.interfolio.com/195388"
+   },
+   {
+    "text": "Postdoctoral Fellow \u2013 Bone Marrow Adipocyte Biology and Maternal Skeletal Health",
+    "href": "https://apply.interfolio.com/196281"
+   },
+   {
+    "text": "Postdoctoral Fellowship in Community-based Implementation Research",
+    "href": "https://apply.interfolio.com/196851"
+   },
+   {
+    "text": "Postdoctoral Fellowship: Molecular dependencies in lung cancer",
+    "href": "https://apply.interfolio.com/197737"
+   },
+   {
+    "text": "Postdoctoral Fellowships in AI & Medical Imaging",
+    "href": "https://apply.interfolio.com/183891"
+   },
+   {
+    "text": "Postdoctoral Position in Cancer Metabolism and Molecular Imaging",
+    "href": "https://apply.interfolio.com/196026"
+   },
+   {
+    "text": "Postdoctoral Position in In Vivo Analysis of Basal Ganglia Circuit Function",
+    "href": "https://apply.interfolio.com/180242"
+   },
+   {
+    "text": "Postdoctoral Position in Physiology and Regeneration",
+    "href": "https://apply.interfolio.com/189959"
+   },
+   {
+    "text": "Postdoctoral Positions in Functional Transcriptomics, Cell Signaling, and Cancer",
+    "href": "https://apply.interfolio.com/196441"
+   },
+   {
+    "text": "Postdoctoral Research - Cancer Biology",
+    "href": "https://apply.interfolio.com/197733"
+   },
+   {
+    "text": "Postdoctoral Researcher - Health Services and Health Economics Research",
+    "href": "https://apply.interfolio.com/190196"
+   }
+  ],
+  "followed": [
+   {
+    "url": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "final": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content",
+    "status": 200,
+    "ats": {
+     "interfolio": [
+      "https://apply.interfolio.com/128348",
+      "https://apply.interfolio.com/129983",
+      "https://apply.interfolio.com/134147",
+      "https://apply.interfolio.com/141297",
+      "https://apply.interfolio.com/141400"
+     ]
+    }
+   },
+   {
+    "url": "https://facultyjobs.upenn.edu/node/453",
+    "final": "https://facultyjobs.upenn.edu/node/453",
+    "status": 200,
+    "ats": {}
+   },
+   {
+    "url": "https://www.hr.upenn.edu/PennHR/careers-at-penn",
+    "final": "https://www.hr.upenn.edu/PennHR/careers-at-penn",
+    "status": 200,
+    "ats": {}
+   },
+   {
+    "url": "https://apply.interfolio.com/177884",
+    "final": "https://apply.interfolio.com/177884",
+    "status": 200,
+    "ats": {}
+   }
+  ]
+ },
+ {
+  "label": "penn-faculty-robots",
+  "url": "https://facultyjobs.upenn.edu/robots.txt",
+  "status": 200,
+  "length": 1594,
+  "final": "https://facultyjobs.upenn.edu/robots.txt",
+  "title": "",
+  "ats": {},
+  "job_links": [],
+  "followed": []
+ },
+ {
+  "label": "penn-bpp-r",
+  "url": "https://www.med.upenn.edu/postdoc/bpp-jobs",
+  "rendered": true,
+  "status": "ok",
+  "final": "https://facultyjobs.upenn.edu/#postdoctoral-positions",
+  "length": 688840,
+  "title": "Penn Faculty Jobs | Search Jobs",
+  "text_length": 143783,
+  "links": [
+   {
+    "text": "Skip to main content",
+    "href": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content"
+   },
+   {
+    "text": "Skip to filters",
+    "href": "https://facultyjobs.upenn.edu/#block-unitblock-2"
+   },
+   {
+    "text": "",
+    "href": "https://facultyjobs.upenn.edu/"
+   },
+   {
+    "text": "Faculty Jobs",
+    "href": "https://facultyjobs.upenn.edu/node/453"
+   },
+   {
+    "text": "school faculty affairs contacts",
+    "href": "https://faculty.upenn.edu/wp-content/uploads/Contact-list-for-Job-board.pdf"
+   },
+   {
+    "text": "Careers at Penn",
+    "href": "https://www.hr.upenn.edu/PennHR/careers-at-penn"
+   },
+   {
+    "text": "Research Associate CDB/AFCRI (CS)",
+    "href": "https://apply.interfolio.com/188958"
+   },
+   {
+    "text": "Director of the Center of Excellence in Environmental Toxicology, Standing Facul",
+    "href": "https://apply.interfolio.com/187117"
+   },
+   {
+    "text": "Endowed Associate/Full Professor of Special Education",
+    "href": "https://apply.interfolio.com/185447"
+   },
+   {
+    "text": "Research Associate-ITMAT",
+    "href": "https://apply.interfolio.com/174790"
+   },
+   {
+    "text": "Moon Family Postdoctoral Fellowship, 2026-27",
+    "href": "https://apply.interfolio.com/177884"
+   },
+   {
+    "text": "Full-time Lecturer/Senior Lecturer and Faculty Director, International Studies",
+    "href": "https://apply.interfolio.com/194895"
+   },
+   {
+    "text": "Part-Time Lecturer in East and Southeast Asia Regional History",
+    "href": "https://apply.interfolio.com/141297"
+   },
+   {
+    "text": "McNeil Center Barra Postdoctoral Fellowship (24 months)",
+    "href": "https://apply.interfolio.com/171764"
+   },
+   {
+    "text": "2027 Assistant Professor of Law",
+    "href": "https://apply.interfolio.com/190020"
+   },
+   {
+    "text": "Abdominal Imaging - Academic Clinician - Junior Rank",
+    "href": "https://apply.interfolio.com/176836"
+   },
+   {
+    "text": "Abdominal Imaging - Academic Clinician \u2013 Senior Ranks",
+    "href": "https://apply.interfolio.com/176838"
+   },
+   {
+    "text": "Abdominal Imaging - Instructor",
+    "href": "https://apply.interfolio.com/176850"
+   },
+   {
+    "text": "AC Faculty Position in Hematological Malignancies/Leukemia - Assistant Professor",
+    "href": "https://apply.interfolio.com/196020"
+   },
+   {
+    "text": "AC Faculty Position in Hematological Malignancies/Leukemia - Senior ranks",
+    "href": "https://apply.interfolio.com/196490"
+   },
+   {
+    "text": "AC Faculty Position in Non-Malignant Hematology - Assistant Professor",
+    "href": "https://apply.interfolio.com/175862"
+   },
+   {
+    "text": "AC Faculty Position Thoracic Oncology - Assistant Professor",
+    "href": "https://apply.interfolio.com/196021"
+   },
+   {
+    "text": "AC Track Faculty - GI Oncology at Penn Presbyterian Medical Center",
+    "href": "https://apply.interfolio.com/163729"
+   },
+   {
+    "text": "AC Track Faculty Position, Division of Infectious Diseases - Assistant Professor",
+    "href": "https://apply.interfolio.com/193357"
+   },
+   {
+    "text": "AC Track Faculty Position, Division of Infectious Diseases - Associate or Full P",
+    "href": "https://apply.interfolio.com/193359"
+   },
+   {
+    "text": "AC Track Faculty Position, Gastrointestinal Cancer, Assistant Professor",
+    "href": "https://apply.interfolio.com/191785"
+   },
+   {
+    "text": "AC Track Faculty Position, Palliative Oncology \u2013 Assistant Professor",
+    "href": "https://apply.interfolio.com/196442"
+   },
+   {
+    "text": "Academic Clinician - GI Hospitalist",
+    "href": "https://apply.interfolio.com/164682"
+   },
+   {
+    "text": "Academic Clinician Assistant Professor",
+    "href": "https://apply.interfolio.com/171407"
+   },
+   {
+    "text": "Academic Clinician Faculty Position - Senior ranks",
+    "href": "https://apply.interfolio.com/163206"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Division of Rheumatology - Junior rank",
+    "href": "https://apply.interfolio.com/174433"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Division of Rheumatology - Senior ranks",
+    "href": "https://apply.interfolio.com/174431"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Gastroenterology - Senior ranks",
+    "href": "https://apply.interfolio.com/192115"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, VA Medical Center - Junior rank",
+    "href": "https://apply.interfolio.com/189051"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, VA Medical Center - Senior ranks",
+    "href": "https://apply.interfolio.com/189049"
+   },
+   {
+    "text": "Academic Clinician Position - Hospitalist Program - Junior Rank",
+    "href": "https://apply.interfolio.com/175954"
+   },
+   {
+    "text": "Academic Clinician Position - Hospitalist Program - Senior Ranks",
+    "href": "https://apply.interfolio.com/175952"
+   },
+   {
+    "text": "Academic Clinician Position, Gastroenterology - Assistant Professor",
+    "href": "https://apply.interfolio.com/191780"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor - Dermatology",
+    "href": "https://apply.interfolio.com/192669"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor in Dermatology",
+    "href": "https://apply.interfolio.com/195871"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor \u2013 Mohs and Dermatological Surgeon",
+    "href": "https://apply.interfolio.com/197524"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor \u2013 Mohs and Dermatological Surgeon",
+    "href": "https://apply.interfolio.com/169375"
+   },
+   {
+    "text": "Academic Clinician Track - Associate or Full Professor \u2013 Mohs and Dermatological",
+    "href": "https://apply.interfolio.com/169377"
+   },
+   {
+    "text": "Academic Clinician Track \u2013 Associate or Full Professor - Dermatology",
+    "href": "https://apply.interfolio.com/171665"
+   },
+   {
+    "text": "Academic Clinician, Assistant Professor Outpatient Psychiatry\u2014CHOP",
+    "href": "https://apply.interfolio.com/180666"
+   },
+   {
+    "text": "Academic Clinician, Assistant Professor, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/169513"
+   },
+   {
+    "text": "Academic Clinician, Associate Professor, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/166163"
+   },
+   {
+    "text": "Academic Clinician, Division of Integrated Behavioral Health, Senior rank-CHOP",
+    "href": "https://apply.interfolio.com/189528"
+   },
+   {
+    "text": "Allergy and Immunology Faculty Position, Assistant Professor",
+    "href": "https://apply.interfolio.com/161827"
+   },
+   {
+    "text": "Anesthesiologist - Assistant Professor",
+    "href": "https://apply.interfolio.com/168423"
+   },
+   {
+    "text": "Anesthesiologist - Associate/Full Professor",
+    "href": "https://apply.interfolio.com/168425"
+   },
+   {
+    "text": "Assistant Professor (Ultrasound), Academic Clinician",
+    "href": "https://apply.interfolio.com/197481"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Pathology - Dept of Patholog",
+    "href": "https://apply.interfolio.com/197407"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Pathology with expertise in ",
+    "href": "https://apply.interfolio.com/196213"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Retina",
+    "href": "https://apply.interfolio.com/186779"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician Track - Outpatient Clinic",
+    "href": "https://apply.interfolio.com/182328"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician- Cutaneous Oncologist (Dermatology)",
+    "href": "https://apply.interfolio.com/183936"
+   },
+   {
+    "text": "Assistant Professor - Academic Movement Disorders Physician - AC Track",
+    "href": "https://apply.interfolio.com/175128"
+   },
+   {
+    "text": "Assistant Professor - Academic Neuro-Oncologist - AC Track",
+    "href": "https://apply.interfolio.com/196157"
+   },
+   {
+    "text": "Assistant Professor - Clinical Neuropsychologist - AC Track",
+    "href": "https://apply.interfolio.com/193531"
+   },
+   {
+    "text": "Assistant Professor - Clinical/Teaching Faculty in Neurocritical Care - AC Track",
+    "href": "https://apply.interfolio.com/194827"
+   },
+   {
+    "text": "Assistant Professor - Clinician Educator Track - Neonatology",
+    "href": "https://apply.interfolio.com/177037"
+   },
+   {
+    "text": "Assistant Professor - Department of Neurology/ Division of Cognitive Neurology -",
+    "href": "https://apply.interfolio.com/175477"
+   },
+   {
+    "text": "Assistant Professor - Neuromuscular Medicine Neurologist \u2013 AC Track",
+    "href": "https://apply.interfolio.com/172588"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Epigenetics Research Professor",
+    "href": "https://apply.interfolio.com/179686"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Humanized models of Liver Disease - Depar",
+    "href": "https://apply.interfolio.com/197432"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Neonatology",
+    "href": "https://apply.interfolio.com/177039"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Division of Experimental Pathology - Childre",
+    "href": "https://apply.interfolio.com/193339"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Neonatology",
+    "href": "https://apply.interfolio.com/177043"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Pediatric Rheumatology",
+    "href": "https://apply.interfolio.com/187317"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician Cardiac Anesthesiologist \u2013 CHOP",
+    "href": "https://apply.interfolio.com/172930"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician Cardiac Critical Care Medicine - CHOP",
+    "href": "https://apply.interfolio.com/172222"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician General Anesthesiology - CHOP",
+    "href": "https://apply.interfolio.com/170481"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician \u2013 Neurohospitalist",
+    "href": "https://apply.interfolio.com/196697"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician \u2013 Stroke/Neurointerventionalist",
+    "href": "https://apply.interfolio.com/197095"
+   },
+   {
+    "text": "Assistant Professor at HUP Cedar - Academic Clinician Track",
+    "href": "https://apply.interfolio.com/160951"
+   },
+   {
+    "text": "Assistant Professor at Pennsylvania Hospital - AC Track",
+    "href": "https://apply.interfolio.com/180159"
+   },
+   {
+    "text": "Assistant Professor CE, Retina Specialist",
+    "href": "https://apply.interfolio.com/169747"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator Cardiac Anesthesiologist \u2013 CHOP",
+    "href": "https://apply.interfolio.com/172928"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator Cardiac Critical Care Medicine - CHOP",
+    "href": "https://apply.interfolio.com/172224"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator General Anesthesiology - CHOP",
+    "href": "https://apply.interfolio.com/170482"
+   },
+   {
+    "text": "Assistant Professor Comprehensive Ophthalmology",
+    "href": "https://apply.interfolio.com/180737"
+   },
+   {
+    "text": "Assistant Professor Faculty Position, Academic Clinician Track (NIV) - Division ",
+    "href": "https://apply.interfolio.com/196252"
+   },
+   {
+    "text": "Assistant Professor Glaucoma",
+    "href": "https://apply.interfolio.com/175244"
+   },
+   {
+    "text": "Assistant Professor in CBT for Anxiety at the CTSA - Academic Clinician Track",
+    "href": "https://apply.interfolio.com/186089"
+   },
+   {
+    "text": "Assistant Professor in the Academic Clinician Track in the Department of Neurosu",
+    "href": "https://apply.interfolio.com/196562"
+   },
+   {
+    "text": "Assistant Professor in the Basser Center for BRCA in partnership with the Depart",
+    "href": "https://apply.interfolio.com/189361"
+   },
+   {
+    "text": "Assistant Professor Nephrology-Hypertension, Academic Clinician Track",
+    "href": "https://apply.interfolio.com/171563"
+   },
+   {
+    "text": "Assistant Professor of Allergy and Immunology, Academic Clinician Track",
+    "href": "https://apply.interfolio.com/197427"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine - diabetes focus",
+    "href": "https://apply.interfolio.com/193992"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine - GU Oncology at Penn Presbyterian Medi",
+    "href": "https://apply.interfolio.com/173476"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine, Echocardiography/Multimodality Faculty",
+    "href": "https://apply.interfolio.com/186581"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine, Interventional Cardiology",
+    "href": "https://apply.interfolio.com/192734"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine- General Endocrinology with a focus on ",
+    "href": "https://apply.interfolio.com/196182"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine/Non-Diabetes Endocrinology",
+    "href": "https://apply.interfolio.com/177949"
+   },
+   {
+    "text": "Assistant Professor of Clinical Neurology at CHOP",
+    "href": "https://apply.interfolio.com/188881"
+   },
+   {
+    "text": "Assistant Professor of Clinical Neurology, Division of General Neurology, AC Tra",
+    "href": "https://apply.interfolio.com/178236"
+   },
+   {
+    "text": "Assistant Professor of Clinical Ob/Gyn specializing in Minimally Invasive Gyneco",
+    "href": "https://apply.interfolio.com/176284"
+   },
+   {
+    "text": "Assistant Professor of Clinical Obstetrics & Gynecology in Surgery at CHOP",
+    "href": "https://apply.interfolio.com/187608"
+   },
+   {
+    "text": "Assistant Professor of Epidemiology, Research Track",
+    "href": "https://apply.interfolio.com/173369"
+   },
+   {
+    "text": "Assistant Professor of Gastrointestinal Surgery (AC track)",
+    "href": "https://apply.interfolio.com/190631"
+   },
+   {
+    "text": "Assistant Professor of Gastrointestinal Surgery at the Hospital of the Universit",
+    "href": "https://apply.interfolio.com/194819"
+   },
+   {
+    "text": "Assistant Professor of Inpatient Psychiatry at HUP Cedar and PAH - AC Track",
+    "href": "https://apply.interfolio.com/185978"
+   },
+   {
+    "text": "Assistant Professor of Neurology and Pediatrics, Clinician Educator Track at CHO",
+    "href": "https://apply.interfolio.com/174289"
+   },
+   {
+    "text": "Assistant Professor of Neurology and Pediatrics, Tenure Track at CHOP",
+    "href": "https://apply.interfolio.com/178117"
+   },
+   {
+    "text": "Assistant Professor of Neurology, General and NIOM, AC Track",
+    "href": "https://apply.interfolio.com/181298"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery Academic Clinician Track, at the Perelman Sc",
+    "href": "https://apply.interfolio.com/170586"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery, Clinician Educator Track, at the University",
+    "href": "https://apply.interfolio.com/169711"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery, Tenure Track in the Department of Neurosurg",
+    "href": "https://apply.interfolio.com/184979"
+   },
+   {
+    "text": "Assistant Professor of Otorhinolaryngology-Head and Neck Surgery, Generalist",
+    "href": "https://apply.interfolio.com/164613"
+   },
+   {
+    "text": "Assistant Professor of Otorhinolaryngology: Head and Neck Surgery, Sleep/Laryngo",
+    "href": "https://apply.interfolio.com/172678"
+   },
+   {
+    "text": "Assistant Professor of Pediatric and Fetal Surgery at CHOP (Tenure)",
+    "href": "https://apply.interfolio.com/195878"
+   },
+   {
+    "text": "Assistant Professor of Pediatric Plastic Hand Surgery at CHOP",
+    "href": "https://apply.interfolio.com/186484"
+   },
+   {
+    "text": "Assistant Professor of Plastic Surgery at Pennsylvania Hospital (AC Track)",
+    "href": "https://apply.interfolio.com/183046"
+   },
+   {
+    "text": "Assistant Professor of Urologic Surgery (AC Track)",
+    "href": "https://apply.interfolio.com/190986"
+   },
+   {
+    "text": "Assistant Professor of Urology (AC Track)",
+    "href": "https://apply.interfolio.com/193831"
+   },
+   {
+    "text": "Assistant Professor of Urology (CE Track)",
+    "href": "https://apply.interfolio.com/193814"
+   },
+   {
+    "text": "Assistant Professor of Urology at CHOP Surgery",
+    "href": "https://apply.interfolio.com/188800"
+   },
+   {
+    "text": "Assistant Professor on the Academic Clinician Track at the Center for Treatment ",
+    "href": "https://apply.interfolio.com/166717"
+   },
+   {
+    "text": "Assistant Professor on the Academic Clinician Track in Cognitive Behavioral Ther",
+    "href": "https://apply.interfolio.com/184538"
+   },
+   {
+    "text": "Assistant Professor Position, Academic Clinician Track - Division of Sleep Medic",
+    "href": "https://apply.interfolio.com/178286"
+   },
+   {
+    "text": "Assistant Professor Pulmonary & Sleep Medicine \u2013 AC Track",
+    "href": "https://apply.interfolio.com/167619"
+   },
+   {
+    "text": "Assistant Professor Pulmonary & Sleep Medicine \u2013 CE or Tenure Track",
+    "href": "https://apply.interfolio.com/167620"
+   },
+   {
+    "text": "Assistant Professor Tenure, Retina Specialist",
+    "href": "https://apply.interfolio.com/197448"
+   },
+   {
+    "text": "Assistant Professor Vascular Surgery (AC Track) at PPMC",
+    "href": "https://apply.interfolio.com/188638"
+   },
+   {
+    "text": "Assistant Professor \u2013 Academic Specialist in Ob/Gyn & Complex Family Planning",
+    "href": "https://apply.interfolio.com/180525"
+   },
+   {
+    "text": "Assistant Professor \u2013 CE Track - Assistant Director of Clinical Immunology Labor",
+    "href": "https://apply.interfolio.com/193000"
+   },
+   {
+    "text": "Assistant Professor, AC of Radiation Oncology [Breast & Gynecologic Service]",
+    "href": "https://apply.interfolio.com/192743"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Adult Congenital Heart Disease",
+    "href": "https://apply.interfolio.com/169829"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Developmental and Behavioral Pediatrics",
+    "href": "https://apply.interfolio.com/172187"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/195778"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/170909"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Infectious Diseases (CHOP)",
+    "href": "https://apply.interfolio.com/160383"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Pediatric Rehabilitation Physiatrist",
+    "href": "https://apply.interfolio.com/174358"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician - Division of Pediatric Nephrology",
+    "href": "https://apply.interfolio.com/168196"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician - Obstetrics and Gynecology including Pe",
+    "href": "https://apply.interfolio.com/181536"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, CHOP Division of Hematology",
+    "href": "https://apply.interfolio.com/194444"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Endocrinology and Dia",
+    "href": "https://apply.interfolio.com/188386"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Human Genetics",
+    "href": "https://apply.interfolio.com/176906"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Neonatology",
+    "href": "https://apply.interfolio.com/161459"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Human Genetics- Biochemical Genet",
+    "href": "https://apply.interfolio.com/188682"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Pediatric Health and Behavior Pro",
+    "href": "https://apply.interfolio.com/185547"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, specializing in adult and pediatr",
+    "href": "https://apply.interfolio.com/188042"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician \u2013 Sleep Center",
+    "href": "https://apply.interfolio.com/177118"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Cell Therapy and Transplant, Pediatric ",
+    "href": "https://apply.interfolio.com/179877"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Division of GI, Hepatology and Nutritio",
+    "href": "https://apply.interfolio.com/168020"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Feeding Center-CHOP",
+    "href": "https://apply.interfolio.com/197391"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Cardiology",
+    "href": "https://apply.interfolio.com/179439"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics",
+    "href": "https://apply.interfolio.com/173554"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics \u2013 Primary Care",
+    "href": "https://apply.interfolio.com/174414"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics-Palliative Care",
+    "href": "https://apply.interfolio.com/194079"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Neuro-Oncology, Pediatric Oncology",
+    "href": "https://apply.interfolio.com/195072"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Adolescent Medicine",
+    "href": "https://apply.interfolio.com/175419"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Dermatology",
+    "href": "https://apply.interfolio.com/171174"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Sports Medicine",
+    "href": "https://apply.interfolio.com/176260"
+   },
+   {
+    "text": "Assistant Professor, CE or Tenure Track, Division of GI, Hepatology and Nutritio",
+    "href": "https://apply.interfolio.com/168024"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Adolescent Medicine",
+    "href": "https://apply.interfolio.com/175422"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Endocrinology and Diabetes",
+    "href": "https://apply.interfolio.com/193123"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Endocrinology and Diabetes, Pediatric",
+    "href": "https://apply.interfolio.com/188474"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Pediatric Rehabilitation Physiatrist (CHOP)",
+    "href": "https://apply.interfolio.com/161305"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator",
+    "href": "https://apply.interfolio.com/175302"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator or Tenure Track, Adolescent Medicine- HI",
+    "href": "https://apply.interfolio.com/185614"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator Track, CHOP Division of Hematology (CHOP",
+    "href": "https://apply.interfolio.com/195830"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Autism, Depression, Transition to Adult",
+    "href": "https://apply.interfolio.com/192472"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Developmental and Behavioral Pediatrics",
+    "href": "https://apply.interfolio.com/161243"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Echocardiography- Pediatric Cardiology",
+    "href": "https://apply.interfolio.com/171928"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Cardiology",
+    "href": "https://apply.interfolio.com/179437"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/189003"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Hematology",
+    "href": "https://apply.interfolio.com/134147"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Oncology- Hematologic Maligna",
+    "href": "https://apply.interfolio.com/174590"
+   },
+   {
+    "text": "Assistant Professor, Movement Disorders Informatics, CE Track",
+    "href": "https://apply.interfolio.com/175800"
+   },
+   {
+    "text": "Assistant Professor, Oculoplastics Specialist",
+    "href": "https://apply.interfolio.com/180733"
+   },
+   {
+    "text": "Assistant Professor, Research Track at CHOP",
+    "href": "https://apply.interfolio.com/188917"
+   },
+   {
+    "text": "Assistant Professor, Research Track, CHOP",
+    "href": "https://apply.interfolio.com/178303"
+   },
+   {
+    "text": "Assistant Professor, Research Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/181190"
+   },
+   {
+    "text": "Assistant Professor, Research Track, Division of GI, Hepatology and Nutrition",
+    "href": "https://apply.interfolio.com/168007"
+   },
+   {
+    "text": "Assistant Professor, Tenure or Clinician-Educator Track, General Pediatrics",
+    "href": "https://apply.interfolio.com/179431"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track \u2014 Children's Hospital of Philadelphia Cardiova",
+    "href": "https://apply.interfolio.com/191889"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Basic and Translational Research in Pediatric",
+    "href": "https://apply.interfolio.com/194395"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Basic and Translational Research in Pediatric",
+    "href": "https://apply.interfolio.com/170810"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, CHOP Division of Hematology",
+    "href": "https://apply.interfolio.com/194591"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Human Genetics",
+    "href": "https://apply.interfolio.com/180369"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Infectious Diseases",
+    "href": "https://apply.interfolio.com/167021"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Pediatric Nephrology",
+    "href": "https://apply.interfolio.com/189541"
+   },
+   {
+    "text": "Assistant Professor- Academic Clinician, Pediatric Behavioral Health (CHOP)",
+    "href": "https://apply.interfolio.com/181528"
+   },
+   {
+    "text": "Assistant Professor- Academic Clinician-Hematopathologist-Department of Patholog",
+    "href": "https://apply.interfolio.com/185973"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Clinical Microbiology Laboratory at",
+    "href": "https://apply.interfolio.com/189174"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Surgical Pathology with Expertise i",
+    "href": "https://apply.interfolio.com/169682"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Transfusion Medicine w/Expertise in",
+    "href": "https://apply.interfolio.com/180972"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician-Neuropathologist, Pathology and Laborator",
+    "href": "https://apply.interfolio.com/183650"
+   },
+   {
+    "text": "Assistant Professor-Clinician Educator-Academic Neuropathologist-Division of Neu",
+    "href": "https://apply.interfolio.com/174614"
+   },
+   {
+    "text": "Assistant Professor-Research Track-Faculty Position in Immunology, Lymph Node Bi",
+    "href": "https://apply.interfolio.com/183707"
+   },
+   {
+    "text": "Assistant Professor-Research Track-Human B Cell Immunologist-Department of Patho",
+    "href": "https://apply.interfolio.com/181904"
+   },
+   {
+    "text": "Assistant Professors in CE or Tenure Track - Department of Ophthalmology - NIH K",
+    "href": "https://apply.interfolio.com/192297"
+   },
+   {
+    "text": "Assistant Vice President and Chief Research Informatics Officer (CRIO), Associat",
+    "href": "https://apply.interfolio.com/180763"
+   },
+   {
+    "text": "Associate and/or Full Professor, Research Track, Division of GI, Hepatology and ",
+    "href": "https://apply.interfolio.com/168018"
+   },
+   {
+    "text": "Associate Chair of Digital and Computational Pathology, Children\u2019s Hospital of P",
+    "href": "https://apply.interfolio.com/164536"
+   },
+   {
+    "text": "Associate Chair of Digital and Computational Pathology, Children\u2019s Hospital of P",
+    "href": "https://apply.interfolio.com/164538"
+   },
+   {
+    "text": "Associate Medical Director of Infection Prevention and Control; Assistant Profes",
+    "href": "https://apply.interfolio.com/160384"
+   },
+   {
+    "text": "Associate or Full Professor - Academic Clinician Track - Neonatology",
+    "href": "https://apply.interfolio.com/177044"
+   }
+  ]
+ },
+ {
+  "label": "penn-faculty-r",
+  "url": "https://facultyjobs.upenn.edu/#postdoctoral-positions",
+  "rendered": true,
+  "status": "ok",
+  "final": "https://facultyjobs.upenn.edu/#postdoctoral-positions",
+  "length": 688840,
+  "title": "Penn Faculty Jobs | Search Jobs",
+  "text_length": 143783,
+  "links": [
+   {
+    "text": "Skip to main content",
+    "href": "https://facultyjobs.upenn.edu/#block-penn-faculty-jobs-theme-content"
+   },
+   {
+    "text": "Skip to filters",
+    "href": "https://facultyjobs.upenn.edu/#block-unitblock-2"
+   },
+   {
+    "text": "",
+    "href": "https://facultyjobs.upenn.edu/"
+   },
+   {
+    "text": "Faculty Jobs",
+    "href": "https://facultyjobs.upenn.edu/node/453"
+   },
+   {
+    "text": "school faculty affairs contacts",
+    "href": "https://faculty.upenn.edu/wp-content/uploads/Contact-list-for-Job-board.pdf"
+   },
+   {
+    "text": "Careers at Penn",
+    "href": "https://www.hr.upenn.edu/PennHR/careers-at-penn"
+   },
+   {
+    "text": "Research Associate CDB/AFCRI (CS)",
+    "href": "https://apply.interfolio.com/188958"
+   },
+   {
+    "text": "Director of the Center of Excellence in Environmental Toxicology, Standing Facul",
+    "href": "https://apply.interfolio.com/187117"
+   },
+   {
+    "text": "Endowed Associate/Full Professor of Special Education",
+    "href": "https://apply.interfolio.com/185447"
+   },
+   {
+    "text": "Research Associate-ITMAT",
+    "href": "https://apply.interfolio.com/174790"
+   },
+   {
+    "text": "Moon Family Postdoctoral Fellowship, 2026-27",
+    "href": "https://apply.interfolio.com/177884"
+   },
+   {
+    "text": "Full-time Lecturer/Senior Lecturer and Faculty Director, International Studies",
+    "href": "https://apply.interfolio.com/194895"
+   },
+   {
+    "text": "Part-Time Lecturer in East and Southeast Asia Regional History",
+    "href": "https://apply.interfolio.com/141297"
+   },
+   {
+    "text": "McNeil Center Barra Postdoctoral Fellowship (24 months)",
+    "href": "https://apply.interfolio.com/171764"
+   },
+   {
+    "text": "2027 Assistant Professor of Law",
+    "href": "https://apply.interfolio.com/190020"
+   },
+   {
+    "text": "Abdominal Imaging - Academic Clinician - Junior Rank",
+    "href": "https://apply.interfolio.com/176836"
+   },
+   {
+    "text": "Abdominal Imaging - Academic Clinician \u2013 Senior Ranks",
+    "href": "https://apply.interfolio.com/176838"
+   },
+   {
+    "text": "Abdominal Imaging - Instructor",
+    "href": "https://apply.interfolio.com/176850"
+   },
+   {
+    "text": "AC Faculty Position in Hematological Malignancies/Leukemia - Assistant Professor",
+    "href": "https://apply.interfolio.com/196020"
+   },
+   {
+    "text": "AC Faculty Position in Hematological Malignancies/Leukemia - Senior ranks",
+    "href": "https://apply.interfolio.com/196490"
+   },
+   {
+    "text": "AC Faculty Position in Non-Malignant Hematology - Assistant Professor",
+    "href": "https://apply.interfolio.com/175862"
+   },
+   {
+    "text": "AC Faculty Position Thoracic Oncology - Assistant Professor",
+    "href": "https://apply.interfolio.com/196021"
+   },
+   {
+    "text": "AC Track Faculty - GI Oncology at Penn Presbyterian Medical Center",
+    "href": "https://apply.interfolio.com/163729"
+   },
+   {
+    "text": "AC Track Faculty Position, Division of Infectious Diseases - Assistant Professor",
+    "href": "https://apply.interfolio.com/193357"
+   },
+   {
+    "text": "AC Track Faculty Position, Division of Infectious Diseases - Associate or Full P",
+    "href": "https://apply.interfolio.com/193359"
+   },
+   {
+    "text": "AC Track Faculty Position, Gastrointestinal Cancer, Assistant Professor",
+    "href": "https://apply.interfolio.com/191785"
+   },
+   {
+    "text": "AC Track Faculty Position, Palliative Oncology \u2013 Assistant Professor",
+    "href": "https://apply.interfolio.com/196442"
+   },
+   {
+    "text": "Academic Clinician - GI Hospitalist",
+    "href": "https://apply.interfolio.com/164682"
+   },
+   {
+    "text": "Academic Clinician Assistant Professor",
+    "href": "https://apply.interfolio.com/171407"
+   },
+   {
+    "text": "Academic Clinician Faculty Position - Senior ranks",
+    "href": "https://apply.interfolio.com/163206"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Division of Rheumatology - Junior rank",
+    "href": "https://apply.interfolio.com/174433"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Division of Rheumatology - Senior ranks",
+    "href": "https://apply.interfolio.com/174431"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, Gastroenterology - Senior ranks",
+    "href": "https://apply.interfolio.com/192115"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, VA Medical Center - Junior rank",
+    "href": "https://apply.interfolio.com/189051"
+   },
+   {
+    "text": "Academic Clinician Faculty Position, VA Medical Center - Senior ranks",
+    "href": "https://apply.interfolio.com/189049"
+   },
+   {
+    "text": "Academic Clinician Position - Hospitalist Program - Junior Rank",
+    "href": "https://apply.interfolio.com/175954"
+   },
+   {
+    "text": "Academic Clinician Position - Hospitalist Program - Senior Ranks",
+    "href": "https://apply.interfolio.com/175952"
+   },
+   {
+    "text": "Academic Clinician Position, Gastroenterology - Assistant Professor",
+    "href": "https://apply.interfolio.com/191780"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor - Dermatology",
+    "href": "https://apply.interfolio.com/192669"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor in Dermatology",
+    "href": "https://apply.interfolio.com/195871"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor \u2013 Mohs and Dermatological Surgeon",
+    "href": "https://apply.interfolio.com/197524"
+   },
+   {
+    "text": "Academic Clinician Track - Assistant Professor \u2013 Mohs and Dermatological Surgeon",
+    "href": "https://apply.interfolio.com/169375"
+   },
+   {
+    "text": "Academic Clinician Track - Associate or Full Professor \u2013 Mohs and Dermatological",
+    "href": "https://apply.interfolio.com/169377"
+   },
+   {
+    "text": "Academic Clinician Track \u2013 Associate or Full Professor - Dermatology",
+    "href": "https://apply.interfolio.com/171665"
+   },
+   {
+    "text": "Academic Clinician, Assistant Professor Outpatient Psychiatry\u2014CHOP",
+    "href": "https://apply.interfolio.com/180666"
+   },
+   {
+    "text": "Academic Clinician, Assistant Professor, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/169513"
+   },
+   {
+    "text": "Academic Clinician, Associate Professor, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/166163"
+   },
+   {
+    "text": "Academic Clinician, Division of Integrated Behavioral Health, Senior rank-CHOP",
+    "href": "https://apply.interfolio.com/189528"
+   },
+   {
+    "text": "Allergy and Immunology Faculty Position, Assistant Professor",
+    "href": "https://apply.interfolio.com/161827"
+   },
+   {
+    "text": "Anesthesiologist - Assistant Professor",
+    "href": "https://apply.interfolio.com/168423"
+   },
+   {
+    "text": "Anesthesiologist - Associate/Full Professor",
+    "href": "https://apply.interfolio.com/168425"
+   },
+   {
+    "text": "Assistant Professor (Ultrasound), Academic Clinician",
+    "href": "https://apply.interfolio.com/197481"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Pathology - Dept of Patholog",
+    "href": "https://apply.interfolio.com/197407"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Pathology with expertise in ",
+    "href": "https://apply.interfolio.com/196213"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician - Surgical Retina",
+    "href": "https://apply.interfolio.com/186779"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician Track - Outpatient Clinic",
+    "href": "https://apply.interfolio.com/182328"
+   },
+   {
+    "text": "Assistant Professor - Academic Clinician- Cutaneous Oncologist (Dermatology)",
+    "href": "https://apply.interfolio.com/183936"
+   },
+   {
+    "text": "Assistant Professor - Academic Movement Disorders Physician - AC Track",
+    "href": "https://apply.interfolio.com/175128"
+   },
+   {
+    "text": "Assistant Professor - Academic Neuro-Oncologist - AC Track",
+    "href": "https://apply.interfolio.com/196157"
+   },
+   {
+    "text": "Assistant Professor - Clinical Neuropsychologist - AC Track",
+    "href": "https://apply.interfolio.com/193531"
+   },
+   {
+    "text": "Assistant Professor - Clinical/Teaching Faculty in Neurocritical Care - AC Track",
+    "href": "https://apply.interfolio.com/194827"
+   },
+   {
+    "text": "Assistant Professor - Clinician Educator Track - Neonatology",
+    "href": "https://apply.interfolio.com/177037"
+   },
+   {
+    "text": "Assistant Professor - Department of Neurology/ Division of Cognitive Neurology -",
+    "href": "https://apply.interfolio.com/175477"
+   },
+   {
+    "text": "Assistant Professor - Neuromuscular Medicine Neurologist \u2013 AC Track",
+    "href": "https://apply.interfolio.com/172588"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Epigenetics Research Professor",
+    "href": "https://apply.interfolio.com/179686"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Humanized models of Liver Disease - Depar",
+    "href": "https://apply.interfolio.com/197432"
+   },
+   {
+    "text": "Assistant Professor - Research Track - Neonatology",
+    "href": "https://apply.interfolio.com/177039"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Division of Experimental Pathology - Childre",
+    "href": "https://apply.interfolio.com/193339"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Neonatology",
+    "href": "https://apply.interfolio.com/177043"
+   },
+   {
+    "text": "Assistant Professor - Tenure Track, Pediatric Rheumatology",
+    "href": "https://apply.interfolio.com/187317"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician Cardiac Anesthesiologist \u2013 CHOP",
+    "href": "https://apply.interfolio.com/172930"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician Cardiac Critical Care Medicine - CHOP",
+    "href": "https://apply.interfolio.com/172222"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician General Anesthesiology - CHOP",
+    "href": "https://apply.interfolio.com/170481"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician \u2013 Neurohospitalist",
+    "href": "https://apply.interfolio.com/196697"
+   },
+   {
+    "text": "Assistant Professor Academic Clinician \u2013 Stroke/Neurointerventionalist",
+    "href": "https://apply.interfolio.com/197095"
+   },
+   {
+    "text": "Assistant Professor at HUP Cedar - Academic Clinician Track",
+    "href": "https://apply.interfolio.com/160951"
+   },
+   {
+    "text": "Assistant Professor at Pennsylvania Hospital - AC Track",
+    "href": "https://apply.interfolio.com/180159"
+   },
+   {
+    "text": "Assistant Professor CE, Retina Specialist",
+    "href": "https://apply.interfolio.com/169747"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator Cardiac Anesthesiologist \u2013 CHOP",
+    "href": "https://apply.interfolio.com/172928"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator Cardiac Critical Care Medicine - CHOP",
+    "href": "https://apply.interfolio.com/172224"
+   },
+   {
+    "text": "Assistant Professor Clinician-Educator General Anesthesiology - CHOP",
+    "href": "https://apply.interfolio.com/170482"
+   },
+   {
+    "text": "Assistant Professor Comprehensive Ophthalmology",
+    "href": "https://apply.interfolio.com/180737"
+   },
+   {
+    "text": "Assistant Professor Faculty Position, Academic Clinician Track (NIV) - Division ",
+    "href": "https://apply.interfolio.com/196252"
+   },
+   {
+    "text": "Assistant Professor Glaucoma",
+    "href": "https://apply.interfolio.com/175244"
+   },
+   {
+    "text": "Assistant Professor in CBT for Anxiety at the CTSA - Academic Clinician Track",
+    "href": "https://apply.interfolio.com/186089"
+   },
+   {
+    "text": "Assistant Professor in the Academic Clinician Track in the Department of Neurosu",
+    "href": "https://apply.interfolio.com/196562"
+   },
+   {
+    "text": "Assistant Professor in the Basser Center for BRCA in partnership with the Depart",
+    "href": "https://apply.interfolio.com/189361"
+   },
+   {
+    "text": "Assistant Professor Nephrology-Hypertension, Academic Clinician Track",
+    "href": "https://apply.interfolio.com/171563"
+   },
+   {
+    "text": "Assistant Professor of Allergy and Immunology, Academic Clinician Track",
+    "href": "https://apply.interfolio.com/197427"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine - diabetes focus",
+    "href": "https://apply.interfolio.com/193992"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine - GU Oncology at Penn Presbyterian Medi",
+    "href": "https://apply.interfolio.com/173476"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine, Echocardiography/Multimodality Faculty",
+    "href": "https://apply.interfolio.com/186581"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine, Interventional Cardiology",
+    "href": "https://apply.interfolio.com/192734"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine- General Endocrinology with a focus on ",
+    "href": "https://apply.interfolio.com/196182"
+   },
+   {
+    "text": "Assistant Professor of Clinical Medicine/Non-Diabetes Endocrinology",
+    "href": "https://apply.interfolio.com/177949"
+   },
+   {
+    "text": "Assistant Professor of Clinical Neurology at CHOP",
+    "href": "https://apply.interfolio.com/188881"
+   },
+   {
+    "text": "Assistant Professor of Clinical Neurology, Division of General Neurology, AC Tra",
+    "href": "https://apply.interfolio.com/178236"
+   },
+   {
+    "text": "Assistant Professor of Clinical Ob/Gyn specializing in Minimally Invasive Gyneco",
+    "href": "https://apply.interfolio.com/176284"
+   },
+   {
+    "text": "Assistant Professor of Clinical Obstetrics & Gynecology in Surgery at CHOP",
+    "href": "https://apply.interfolio.com/187608"
+   },
+   {
+    "text": "Assistant Professor of Epidemiology, Research Track",
+    "href": "https://apply.interfolio.com/173369"
+   },
+   {
+    "text": "Assistant Professor of Gastrointestinal Surgery (AC track)",
+    "href": "https://apply.interfolio.com/190631"
+   },
+   {
+    "text": "Assistant Professor of Gastrointestinal Surgery at the Hospital of the Universit",
+    "href": "https://apply.interfolio.com/194819"
+   },
+   {
+    "text": "Assistant Professor of Inpatient Psychiatry at HUP Cedar and PAH - AC Track",
+    "href": "https://apply.interfolio.com/185978"
+   },
+   {
+    "text": "Assistant Professor of Neurology and Pediatrics, Clinician Educator Track at CHO",
+    "href": "https://apply.interfolio.com/174289"
+   },
+   {
+    "text": "Assistant Professor of Neurology and Pediatrics, Tenure Track at CHOP",
+    "href": "https://apply.interfolio.com/178117"
+   },
+   {
+    "text": "Assistant Professor of Neurology, General and NIOM, AC Track",
+    "href": "https://apply.interfolio.com/181298"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery Academic Clinician Track, at the Perelman Sc",
+    "href": "https://apply.interfolio.com/170586"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery, Clinician Educator Track, at the University",
+    "href": "https://apply.interfolio.com/169711"
+   },
+   {
+    "text": "Assistant Professor of Neurosurgery, Tenure Track in the Department of Neurosurg",
+    "href": "https://apply.interfolio.com/184979"
+   },
+   {
+    "text": "Assistant Professor of Otorhinolaryngology-Head and Neck Surgery, Generalist",
+    "href": "https://apply.interfolio.com/164613"
+   },
+   {
+    "text": "Assistant Professor of Otorhinolaryngology: Head and Neck Surgery, Sleep/Laryngo",
+    "href": "https://apply.interfolio.com/172678"
+   },
+   {
+    "text": "Assistant Professor of Pediatric and Fetal Surgery at CHOP (Tenure)",
+    "href": "https://apply.interfolio.com/195878"
+   },
+   {
+    "text": "Assistant Professor of Pediatric Plastic Hand Surgery at CHOP",
+    "href": "https://apply.interfolio.com/186484"
+   },
+   {
+    "text": "Assistant Professor of Plastic Surgery at Pennsylvania Hospital (AC Track)",
+    "href": "https://apply.interfolio.com/183046"
+   },
+   {
+    "text": "Assistant Professor of Urologic Surgery (AC Track)",
+    "href": "https://apply.interfolio.com/190986"
+   },
+   {
+    "text": "Assistant Professor of Urology (AC Track)",
+    "href": "https://apply.interfolio.com/193831"
+   },
+   {
+    "text": "Assistant Professor of Urology (CE Track)",
+    "href": "https://apply.interfolio.com/193814"
+   },
+   {
+    "text": "Assistant Professor of Urology at CHOP Surgery",
+    "href": "https://apply.interfolio.com/188800"
+   },
+   {
+    "text": "Assistant Professor on the Academic Clinician Track at the Center for Treatment ",
+    "href": "https://apply.interfolio.com/166717"
+   },
+   {
+    "text": "Assistant Professor on the Academic Clinician Track in Cognitive Behavioral Ther",
+    "href": "https://apply.interfolio.com/184538"
+   },
+   {
+    "text": "Assistant Professor Position, Academic Clinician Track - Division of Sleep Medic",
+    "href": "https://apply.interfolio.com/178286"
+   },
+   {
+    "text": "Assistant Professor Pulmonary & Sleep Medicine \u2013 AC Track",
+    "href": "https://apply.interfolio.com/167619"
+   },
+   {
+    "text": "Assistant Professor Pulmonary & Sleep Medicine \u2013 CE or Tenure Track",
+    "href": "https://apply.interfolio.com/167620"
+   },
+   {
+    "text": "Assistant Professor Tenure, Retina Specialist",
+    "href": "https://apply.interfolio.com/197448"
+   },
+   {
+    "text": "Assistant Professor Vascular Surgery (AC Track) at PPMC",
+    "href": "https://apply.interfolio.com/188638"
+   },
+   {
+    "text": "Assistant Professor \u2013 Academic Specialist in Ob/Gyn & Complex Family Planning",
+    "href": "https://apply.interfolio.com/180525"
+   },
+   {
+    "text": "Assistant Professor \u2013 CE Track - Assistant Director of Clinical Immunology Labor",
+    "href": "https://apply.interfolio.com/193000"
+   },
+   {
+    "text": "Assistant Professor, AC of Radiation Oncology [Breast & Gynecologic Service]",
+    "href": "https://apply.interfolio.com/192743"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Adult Congenital Heart Disease",
+    "href": "https://apply.interfolio.com/169829"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Developmental and Behavioral Pediatrics",
+    "href": "https://apply.interfolio.com/172187"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/195778"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/170909"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Infectious Diseases (CHOP)",
+    "href": "https://apply.interfolio.com/160383"
+   },
+   {
+    "text": "Assistant Professor, AC Track, Pediatric Rehabilitation Physiatrist",
+    "href": "https://apply.interfolio.com/174358"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician - Division of Pediatric Nephrology",
+    "href": "https://apply.interfolio.com/168196"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician - Obstetrics and Gynecology including Pe",
+    "href": "https://apply.interfolio.com/181536"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, CHOP Division of Hematology",
+    "href": "https://apply.interfolio.com/194444"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Endocrinology and Dia",
+    "href": "https://apply.interfolio.com/188386"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Human Genetics",
+    "href": "https://apply.interfolio.com/176906"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Division of Neonatology",
+    "href": "https://apply.interfolio.com/161459"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Human Genetics- Biochemical Genet",
+    "href": "https://apply.interfolio.com/188682"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, Pediatric Health and Behavior Pro",
+    "href": "https://apply.interfolio.com/185547"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician Track, specializing in adult and pediatr",
+    "href": "https://apply.interfolio.com/188042"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician \u2013 Sleep Center",
+    "href": "https://apply.interfolio.com/177118"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Cell Therapy and Transplant, Pediatric ",
+    "href": "https://apply.interfolio.com/179877"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Division of GI, Hepatology and Nutritio",
+    "href": "https://apply.interfolio.com/168020"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Feeding Center-CHOP",
+    "href": "https://apply.interfolio.com/197391"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Cardiology",
+    "href": "https://apply.interfolio.com/179439"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics",
+    "href": "https://apply.interfolio.com/173554"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics \u2013 Primary Care",
+    "href": "https://apply.interfolio.com/174414"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, General Pediatrics-Palliative Care",
+    "href": "https://apply.interfolio.com/194079"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Neuro-Oncology, Pediatric Oncology",
+    "href": "https://apply.interfolio.com/195072"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Adolescent Medicine",
+    "href": "https://apply.interfolio.com/175419"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Dermatology",
+    "href": "https://apply.interfolio.com/171174"
+   },
+   {
+    "text": "Assistant Professor, Academic Clinician, Pediatric Sports Medicine",
+    "href": "https://apply.interfolio.com/176260"
+   },
+   {
+    "text": "Assistant Professor, CE or Tenure Track, Division of GI, Hepatology and Nutritio",
+    "href": "https://apply.interfolio.com/168024"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Adolescent Medicine",
+    "href": "https://apply.interfolio.com/175422"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Endocrinology and Diabetes",
+    "href": "https://apply.interfolio.com/193123"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Division of Endocrinology and Diabetes, Pediatric",
+    "href": "https://apply.interfolio.com/188474"
+   },
+   {
+    "text": "Assistant Professor, CE Track, Pediatric Rehabilitation Physiatrist (CHOP)",
+    "href": "https://apply.interfolio.com/161305"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator",
+    "href": "https://apply.interfolio.com/175302"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator or Tenure Track, Adolescent Medicine- HI",
+    "href": "https://apply.interfolio.com/185614"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator Track, CHOP Division of Hematology (CHOP",
+    "href": "https://apply.interfolio.com/195830"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Autism, Depression, Transition to Adult",
+    "href": "https://apply.interfolio.com/192472"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Developmental and Behavioral Pediatrics",
+    "href": "https://apply.interfolio.com/161243"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Echocardiography- Pediatric Cardiology",
+    "href": "https://apply.interfolio.com/171928"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Cardiology",
+    "href": "https://apply.interfolio.com/179437"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Emergency Medicine",
+    "href": "https://apply.interfolio.com/189003"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Hematology",
+    "href": "https://apply.interfolio.com/134147"
+   },
+   {
+    "text": "Assistant Professor, Clinician Educator, Pediatric Oncology- Hematologic Maligna",
+    "href": "https://apply.interfolio.com/174590"
+   },
+   {
+    "text": "Assistant Professor, Movement Disorders Informatics, CE Track",
+    "href": "https://apply.interfolio.com/175800"
+   },
+   {
+    "text": "Assistant Professor, Oculoplastics Specialist",
+    "href": "https://apply.interfolio.com/180733"
+   },
+   {
+    "text": "Assistant Professor, Research Track at CHOP",
+    "href": "https://apply.interfolio.com/188917"
+   },
+   {
+    "text": "Assistant Professor, Research Track, CHOP",
+    "href": "https://apply.interfolio.com/178303"
+   },
+   {
+    "text": "Assistant Professor, Research Track, Division of Allergy and Immunology",
+    "href": "https://apply.interfolio.com/181190"
+   },
+   {
+    "text": "Assistant Professor, Research Track, Division of GI, Hepatology and Nutrition",
+    "href": "https://apply.interfolio.com/168007"
+   },
+   {
+    "text": "Assistant Professor, Tenure or Clinician-Educator Track, General Pediatrics",
+    "href": "https://apply.interfolio.com/179431"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track \u2014 Children's Hospital of Philadelphia Cardiova",
+    "href": "https://apply.interfolio.com/191889"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Basic and Translational Research in Pediatric",
+    "href": "https://apply.interfolio.com/194395"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Basic and Translational Research in Pediatric",
+    "href": "https://apply.interfolio.com/170810"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, CHOP Division of Hematology",
+    "href": "https://apply.interfolio.com/194591"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Human Genetics",
+    "href": "https://apply.interfolio.com/180369"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Infectious Diseases",
+    "href": "https://apply.interfolio.com/167021"
+   },
+   {
+    "text": "Assistant Professor, Tenure Track, Pediatric Nephrology",
+    "href": "https://apply.interfolio.com/189541"
+   },
+   {
+    "text": "Assistant Professor- Academic Clinician, Pediatric Behavioral Health (CHOP)",
+    "href": "https://apply.interfolio.com/181528"
+   },
+   {
+    "text": "Assistant Professor- Academic Clinician-Hematopathologist-Department of Patholog",
+    "href": "https://apply.interfolio.com/185973"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Clinical Microbiology Laboratory at",
+    "href": "https://apply.interfolio.com/189174"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Surgical Pathology with Expertise i",
+    "href": "https://apply.interfolio.com/169682"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician Track-Transfusion Medicine w/Expertise in",
+    "href": "https://apply.interfolio.com/180972"
+   },
+   {
+    "text": "Assistant Professor-Academic Clinician-Neuropathologist, Pathology and Laborator",
+    "href": "https://apply.interfolio.com/183650"
+   },
+   {
+    "text": "Assistant Professor-Clinician Educator-Academic Neuropathologist-Division of Neu",
+    "href": "https://apply.interfolio.com/174614"
+   },
+   {
+    "text": "Assistant Professor-Research Track-Faculty Position in Immunology, Lymph Node Bi",
+    "href": "https://apply.interfolio.com/183707"
+   },
+   {
+    "text": "Assistant Professor-Research Track-Human B Cell Immunologist-Department of Patho",
+    "href": "https://apply.interfolio.com/181904"
+   },
+   {
+    "text": "Assistant Professors in CE or Tenure Track - Department of Ophthalmology - NIH K",
+    "href": "https://apply.interfolio.com/192297"
+   },
+   {
+    "text": "Assistant Vice President and Chief Research Informatics Officer (CRIO), Associat",
+    "href": "https://apply.interfolio.com/180763"
+   },
+   {
+    "text": "Associate and/or Full Professor, Research Track, Division of GI, Hepatology and ",
+    "href": "https://apply.interfolio.com/168018"
+   },
+   {
+    "text": "Associate Chair of Digital and Computational Pathology, Children\u2019s Hospital of P",
+    "href": "https://apply.interfolio.com/164536"
+   },
+   {
+    "text": "Associate Chair of Digital and Computational Pathology, Children\u2019s Hospital of P",
+    "href": "https://apply.interfolio.com/164538"
+   },
+   {
+    "text": "Associate Medical Director of Infection Prevention and Control; Assistant Profes",
+    "href": "https://apply.interfolio.com/160384"
+   },
+   {
+    "text": "Associate or Full Professor - Academic Clinician Track - Neonatology",
+    "href": "https://apply.interfolio.com/177044"
+   }
+  ]
+ }
+]
