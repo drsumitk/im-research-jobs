@@ -39,7 +39,7 @@ jobs:
 
       - name: Scan careers sites
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # empty if you have not added it; the AI step is then skipped
+          ANTHROPIC_API_KEY: ${{ secrets.NEVER || secrets.ANTHROPIC_API_KEY }}   # the secret named NEVER holds the current key; empty skips the AI step
         run: python -m tracker.run
 
       - name: Save data

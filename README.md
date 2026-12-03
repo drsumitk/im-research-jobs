@@ -167,7 +167,7 @@ Neither the rules nor the AI are perfect. Treat "Matches" as a shortlist and rea
 1. Go to platform.claude.com, sign in, and add a small amount of prepaid credit.
 2. **Settings > Workspaces**: create a workspace called `job-tracker`, open it, click **Spend limits**, and set a monthly cap (for example USD 5). Spend limits cannot be set on the Default workspace, which is why a separate one is used.
 3. Create an API key inside that workspace. Copy it once.
-4. In GitHub: repository **Settings > Secrets and variables > Actions > New repository secret**. Name: `ANTHROPIC_API_KEY`. Value: the key. Save.
+4. In GitHub: repository **Settings > Secrets and variables > Actions > New repository secret**. Name: `NEVER` (the workflow also falls back to an older secret named `ANTHROPIC_API_KEY`). Value: the key. Save.
 
 Expected cost (estimate): the classifier uses Claude Haiku 5.5, priced at USD 0.10 per million input tokens and USD 0.50 per million output tokens for prompts under 100,000 tokens. One posting is roughly 2,500 input and 200 output tokens, so about USD 0.0004 per posting. The first run may classify up to 150 postings (under USD 0.10); later days only new postings are classified. Check the price page yourself before relying on this.
 
